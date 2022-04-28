@@ -5,7 +5,7 @@
     <key>CFBundleExecutable</key>
     <string>BikeShareKit</string>
     <key>CFBundleIdentifier</key>
-    <string>com.surrus.common.BikeShareKit</string>
+    <string>dev.johnoreilly.common.BikeShareKit</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>

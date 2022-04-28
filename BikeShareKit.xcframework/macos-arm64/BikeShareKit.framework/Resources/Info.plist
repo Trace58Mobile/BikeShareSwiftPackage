@@ -5,7 +5,7 @@
     <key>CFBundleExecutable</key>
     <string>BikeShareKit</string>
     <key>CFBundleIdentifier</key>
-    <string>com.surrus.common.BikeShareKit</string>
+    <string>dev.johnoreilly.common.BikeShareKit</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
@@ -16,16 +16,9 @@
     <string>1.0</string>
     <key>CFBundleSupportedPlatforms</key>
     <array>
-        <string>iPhoneSimulator</string>
+        <string>MacOSX</string>
     </array>
     <key>CFBundleVersion</key>
     <string>1</string>
-    <key>MinimumOSVersion</key>
-    <string>9.0</string>
-    <key>UIDeviceFamily</key>
-    <array>
-        <integer>1</integer>
-        <integer>2</integer>       
-    </array>
 </dict>
 </plist>
