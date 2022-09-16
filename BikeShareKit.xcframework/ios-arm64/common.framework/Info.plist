@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleExecutable</key>
-    <string>BikeShareKit</string>
+    <string>common</string>
     <key>CFBundleIdentifier</key>
-    <string>dev.johnoreilly.common.BikeShareKit</string>
+    <string>dev.johnoreilly.common.common</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>BikeShareKit</string>
+    <string>common</string>
     <key>CFBundlePackageType</key>
     <string>FMWK</string>
     <key>CFBundleShortVersionString</key>
