@@ -6,9 +6,9 @@
 #import <Foundation/NSString.h>
 #import <Foundation/NSValue.h>
 
-@class CommonNetwork, CommonKtor_client_coreHttpClient, CommonNetworkResult, CommonKotlinUnit, NSError, CommonNetworkListResult, CommonLocationCompanion, CommonLocation, CommonStation, CommonNetworkDTOCompanion, CommonNetworkDTO, CommonNetworkListResultCompanion, CommonNetworkResultCompanion, CommonStationCompanion, CommonKoin_coreKoin, CommonCityBikesRepositoryCompanion, CommonNetworkDbCompanion, CommonKoin_coreModule, CommonKotlinx_serialization_jsonJson, CommonKoin_coreKoinApplication, CommonKtor_client_coreHttpClientEngineConfig, CommonKtor_client_coreHttpClientConfig<T>, CommonKtor_eventsEvents, CommonKtor_client_coreHttpReceivePipeline, CommonKtor_client_coreHttpRequestPipeline, CommonKtor_client_coreHttpResponsePipeline, CommonKtor_client_coreHttpSendPipeline, CommonKotlinThrowable, CommonKotlinArray<T>, CommonKotlinException, CommonKotlinRuntimeException, CommonKotlinIllegalStateException, CommonKoin_coreScope, CommonKoin_coreParametersHolder, CommonKotlinLazyThreadSafetyMode, CommonKoin_coreLogger, CommonKoin_coreInstanceRegistry, CommonKoin_corePropertyRegistry, CommonKoin_coreScopeRegistry, CommonKoin_coreInstanceFactory<T>, CommonKotlinPair<__covariant A, __covariant B>, CommonKoin_coreScopeDSL, CommonKoin_coreSingleInstanceFactory<T>, CommonKtor_client_coreHttpRequestData, CommonKtor_client_coreHttpResponseData, CommonKotlinx_coroutines_coreCoroutineDispatcher, CommonKotlinx_serialization_coreSerializersModule, CommonKotlinx_serialization_jsonJsonDefault, CommonKotlinx_serialization_jsonJsonElement, CommonKotlinx_serialization_jsonJsonConfiguration, CommonKoin_coreKoinApplicationCompanion, CommonKoin_coreLevel, CommonKtor_client_coreProxyConfig, CommonKtor_utilsAttributeKey<T>, CommonKtor_eventsEventDefinition<T>, CommonKtor_utilsPipelinePhase, CommonKtor_utilsPipeline<TSubject, TContext>, CommonKtor_client_coreHttpReceivePipelinePhases, CommonKtor_client_coreHttpResponse, CommonKtor_client_coreHttpRequestPipelinePhases, CommonKtor_client_coreHttpRequestBuilder, CommonKtor_client_coreHttpResponsePipelinePhases, CommonKtor_client_coreHttpResponseContainer, CommonKtor_client_coreHttpClientCall, CommonKtor_client_coreHttpSendPipelinePhases, CommonKotlinx_serialization_coreSerialKind, CommonKotlinNothing, CommonKoin_coreLockable, CommonKoin_coreParametersHolderCompanion, CommonKotlinEnumCompanion, CommonKotlinEnum<E>, CommonKoin_coreScopeRegistryCompanion, CommonKoin_coreBeanDefinition<T>, CommonKoin_coreInstanceFactoryCompanion, CommonKoin_coreInstanceContext, CommonKtor_httpUrl, CommonKtor_httpHttpMethod, CommonKtor_httpOutgoingContent, CommonKtor_httpHttpStatusCode, CommonKtor_utilsGMTDate, CommonKtor_httpHttpProtocolVersion, CommonKotlinAbstractCoroutineContextElement, CommonKotlinx_coroutines_coreCoroutineDispatcherKey, CommonKotlinx_serialization_jsonJsonElementCompanion, CommonKtor_httpHeadersBuilder, CommonKtor_client_coreHttpRequestBuilderCompanion, CommonKtor_httpURLBuilder, CommonKtor_utilsTypeInfo, CommonKtor_client_coreHttpClientCallCompanion, CommonKoin_coreKind, CommonKoin_coreCallbacks<T>, CommonKtor_httpUrlCompanion, CommonKtor_httpURLProtocol, CommonKtor_httpHttpMethodCompanion, CommonKtor_httpContentType, CommonKotlinCancellationException, CommonKtor_httpHttpStatusCodeCompanion, CommonKtor_utilsGMTDateCompanion, CommonKtor_utilsWeekDay, CommonKtor_utilsMonth, CommonKtor_httpHttpProtocolVersionCompanion, CommonKotlinAbstractCoroutineContextKey<B, E>, CommonKtor_ioMemory, CommonKtor_ioChunkBuffer, CommonKotlinByteArray, CommonKtor_ioBuffer, CommonKtor_ioByteReadPacket, CommonKtor_utilsStringValuesBuilderImpl, CommonKtor_httpURLBuilderCompanion, CommonKtor_httpURLProtocolCompanion, CommonKtor_httpHeaderValueParam, CommonKtor_httpHeaderValueWithParametersCompanion, CommonKtor_httpHeaderValueWithParameters, CommonKtor_httpContentTypeCompanion, CommonKtor_utilsWeekDayCompanion, CommonKtor_utilsMonthCompanion, CommonKtor_ioMemoryCompanion, CommonKtor_ioBufferCompanion, CommonKtor_ioChunkBufferCompanion, CommonKotlinByteIterator, CommonKtor_ioInputCompanion, CommonKtor_ioInput, CommonKtor_ioByteReadPacketCompanion, CommonKotlinKTypeProjection, CommonKotlinx_coroutines_coreAtomicDesc, CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp, CommonKotlinKVariance, CommonKotlinKTypeProjectionCompanion, CommonKotlinx_coroutines_coreAtomicOp<__contravariant T>, CommonKotlinx_coroutines_coreOpDescriptor, CommonKotlinx_coroutines_coreLockFreeLinkedListNode, CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAbstractAtomicDesc, CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAddLastDesc<T>, CommonKotlinx_coroutines_coreLockFreeLinkedListNodeRemoveFirstDesc<T>;
+@class CommonNetwork, CommonKtor_client_coreHttpClient, CommonNetworkResult, CommonNetworkListResult, CommonLocationCompanion, CommonLocation, CommonStation, CommonNetworkDTOCompanion, CommonNetworkDTO, CommonNetworkListResultCompanion, CommonNetworkResultCompanion, CommonStationCompanion, CommonKoin_coreKoin, CommonCityBikesRepositoryCompanion, CommonNetworkDbCompanion, CommonKmm_viewmodel_coreKMMViewModel, CommonCountry, CommonCountriesViewModelShared, CommonKotlinUnit, NSError, CommonNetworksViewModelShared, CommonStationsViewModelShared, CommonKoin_coreModule, CommonKotlinx_serialization_jsonJson, CommonKoin_coreKoinApplication, CommonKtor_client_coreHttpClientEngineConfig, CommonKtor_client_coreHttpClientConfig<T>, CommonKtor_eventsEvents, CommonKtor_client_coreHttpReceivePipeline, CommonKtor_client_coreHttpRequestPipeline, CommonKtor_client_coreHttpResponsePipeline, CommonKtor_client_coreHttpSendPipeline, CommonKotlinThrowable, CommonKotlinArray<T>, CommonKotlinException, CommonKotlinRuntimeException, CommonKotlinIllegalStateException, CommonKoin_coreScope, CommonKoin_coreParametersHolder, CommonKotlinLazyThreadSafetyMode, CommonKoin_coreLogger, CommonKoin_coreExtensionManager, CommonKoin_coreInstanceRegistry, CommonKoin_corePropertyRegistry, CommonKoin_coreScopeRegistry, CommonKoin_coreKoinDefinition<R>, CommonKoin_coreInstanceFactory<T>, CommonKoin_coreSingleInstanceFactory<T>, CommonKoin_coreScopeDSL, CommonKtor_client_coreHttpRequestData, CommonKtor_client_coreHttpResponseData, CommonKotlinx_coroutines_coreCoroutineDispatcher, CommonKotlinx_serialization_coreSerializersModule, CommonKotlinx_serialization_jsonJsonDefault, CommonKotlinx_serialization_jsonJsonElement, CommonKotlinx_serialization_jsonJsonConfiguration, CommonKoin_coreKoinApplicationCompanion, CommonKoin_coreLevel, CommonKtor_client_coreProxyConfig, CommonKtor_utilsAttributeKey<T>, CommonKtor_eventsEventDefinition<T>, CommonKtor_utilsPipelinePhase, CommonKtor_utilsPipeline<TSubject, TContext>, CommonKtor_client_coreHttpReceivePipelinePhases, CommonKtor_client_coreHttpResponse, CommonKtor_client_coreHttpRequestPipelinePhases, CommonKtor_client_coreHttpRequestBuilder, CommonKtor_client_coreHttpResponsePipelinePhases, CommonKtor_client_coreHttpResponseContainer, CommonKtor_client_coreHttpClientCall, CommonKtor_client_coreHttpSendPipelinePhases, CommonKotlinx_serialization_coreSerialKind, CommonKotlinNothing, CommonKoin_coreLockable, CommonKotlinEnumCompanion, CommonKotlinEnum<E>, CommonKoin_coreScopeRegistryCompanion, CommonKoin_coreBeanDefinition<T>, CommonKoin_coreInstanceFactoryCompanion, CommonKoin_coreInstanceContext, CommonKtor_httpUrl, CommonKtor_httpHttpMethod, CommonKtor_httpOutgoingContent, CommonKtor_httpHttpStatusCode, CommonKtor_utilsGMTDate, CommonKtor_httpHttpProtocolVersion, CommonKotlinAbstractCoroutineContextElement, CommonKotlinx_coroutines_coreCoroutineDispatcherKey, CommonKotlinx_serialization_jsonJsonElementCompanion, CommonKtor_httpHeadersBuilder, CommonKtor_client_coreHttpRequestBuilderCompanion, CommonKtor_httpURLBuilder, CommonKtor_utilsTypeInfo, CommonKtor_client_coreHttpClientCallCompanion, CommonKoin_coreKind, CommonKoin_coreCallbacks<T>, CommonKtor_httpUrlCompanion, CommonKtor_httpURLProtocol, CommonKtor_httpHttpMethodCompanion, CommonKtor_httpContentType, CommonKotlinCancellationException, CommonKtor_httpHttpStatusCodeCompanion, CommonKtor_utilsGMTDateCompanion, CommonKtor_utilsWeekDay, CommonKtor_utilsMonth, CommonKtor_httpHttpProtocolVersionCompanion, CommonKotlinAbstractCoroutineContextKey<B, E>, CommonKtor_ioMemory, CommonKtor_ioChunkBuffer, CommonKtor_ioBuffer, CommonKotlinByteArray, CommonKtor_ioByteReadPacket, CommonKtor_utilsStringValuesBuilderImpl, CommonKtor_httpURLBuilderCompanion, CommonKtor_httpURLProtocolCompanion, CommonKtor_httpHeaderValueParam, CommonKtor_httpHeaderValueWithParametersCompanion, CommonKtor_httpHeaderValueWithParameters, CommonKtor_httpContentTypeCompanion, CommonKtor_utilsWeekDayCompanion, CommonKtor_utilsMonthCompanion, CommonKtor_ioMemoryCompanion, CommonKtor_ioBufferCompanion, CommonKtor_ioChunkBufferCompanion, CommonKotlinByteIterator, CommonKtor_ioInputCompanion, CommonKtor_ioInput, CommonKtor_ioByteReadPacketCompanion, CommonKotlinKTypeProjection, CommonKotlinKVariance, CommonKotlinKTypeProjectionCompanion;
 
-@protocol CommonKotlinx_serialization_coreKSerializer, CommonKoin_coreKoinComponent, CommonKotlinx_coroutines_coreFlow, CommonKotlinx_coroutines_coreStateFlow, CommonLibrary_baseDeleteable, CommonLibrary_baseBaseRealmObject, CommonLibrary_baseRealmObject, CommonKtor_client_coreHttpClientEngine, CommonKotlinCoroutineContext, CommonKotlinx_coroutines_coreCoroutineScope, CommonKtor_ioCloseable, CommonKtor_client_coreHttpClientEngineCapability, CommonKtor_utilsAttributes, CommonKotlinx_serialization_coreEncoder, CommonKotlinx_serialization_coreSerialDescriptor, CommonKotlinx_serialization_coreSerializationStrategy, CommonKotlinx_serialization_coreDecoder, CommonKotlinx_serialization_coreDeserializationStrategy, CommonKoin_coreKoinScopeComponent, CommonKoin_coreQualifier, CommonKotlinKClass, CommonKotlinLazy, CommonKotlinx_coroutines_coreFlowCollector, CommonKotlinx_coroutines_coreSharedFlow, CommonKotlinx_serialization_coreSerialFormat, CommonKotlinx_serialization_coreStringFormat, CommonKotlinCoroutineContextElement, CommonKotlinCoroutineContextKey, CommonKtor_client_coreHttpClientPlugin, CommonKotlinx_coroutines_coreDisposableHandle, CommonKotlinSuspendFunction2, CommonKotlinIterator, CommonKotlinx_serialization_coreCompositeEncoder, CommonKotlinAnnotation, CommonKotlinx_serialization_coreCompositeDecoder, CommonKoin_coreScopeCallback, CommonKotlinKDeclarationContainer, CommonKotlinKAnnotatedElement, CommonKotlinKClassifier, CommonKotlinComparable, CommonKtor_httpHeaders, CommonKotlinx_coroutines_coreJob, CommonKotlinContinuation, CommonKotlinContinuationInterceptor, CommonKotlinx_coroutines_coreRunnable, CommonKotlinx_serialization_coreSerializersModuleCollector, CommonKotlinFunction, CommonKtor_httpHttpMessage, CommonKtor_ioByteReadChannel, CommonKtor_httpHttpMessageBuilder, CommonKtor_client_coreHttpRequest, CommonKtor_httpParameters, CommonKotlinMapEntry, CommonKtor_utilsStringValues, CommonKotlinx_coroutines_coreChildHandle, CommonKotlinx_coroutines_coreChildJob, CommonKotlinSequence, CommonKotlinx_coroutines_coreSelectClause0, CommonKtor_ioReadSession, CommonKotlinSuspendFunction1, CommonKotlinAppendable, CommonKtor_utilsStringValuesBuilder, CommonKtor_httpParametersBuilder, CommonKotlinKType, CommonKotlinx_coroutines_coreParentJob, CommonKotlinx_coroutines_coreSelectInstance, CommonKotlinSuspendFunction0, CommonKtor_ioObjectPool;
+@protocol CommonKotlinx_serialization_coreKSerializer, CommonKoin_coreKoinComponent, CommonKotlinx_coroutines_coreFlow, CommonKotlinx_coroutines_coreStateFlow, CommonLibrary_baseDeleteable, CommonLibrary_baseBaseRealmObject, CommonLibrary_baseTypedRealmObject, CommonLibrary_baseRealmObject, KMMVMViewModelScope, CommonKtor_client_coreHttpClientEngine, CommonKotlinCoroutineContext, CommonKotlinx_coroutines_coreCoroutineScope, CommonKtor_ioCloseable, CommonKtor_client_coreHttpClientEngineCapability, CommonKtor_utilsAttributes, CommonKotlinx_serialization_coreEncoder, CommonKotlinx_serialization_coreSerialDescriptor, CommonKotlinx_serialization_coreSerializationStrategy, CommonKotlinx_serialization_coreDecoder, CommonKotlinx_serialization_coreDeserializationStrategy, CommonKoin_coreKoinScopeComponent, CommonKoin_coreQualifier, CommonKotlinKClass, CommonKotlinLazy, CommonKotlinx_coroutines_coreFlowCollector, CommonKotlinx_coroutines_coreSharedFlow, CommonKotlinx_serialization_coreSerialFormat, CommonKotlinx_serialization_coreStringFormat, CommonKotlinCoroutineContextElement, CommonKotlinCoroutineContextKey, CommonKtor_client_coreHttpClientPlugin, CommonKotlinx_coroutines_coreDisposableHandle, CommonKotlinSuspendFunction2, CommonKotlinIterator, CommonKotlinx_serialization_coreCompositeEncoder, CommonKotlinAnnotation, CommonKotlinx_serialization_coreCompositeDecoder, CommonKoin_coreScopeCallback, CommonKotlinKDeclarationContainer, CommonKotlinKAnnotatedElement, CommonKotlinKClassifier, CommonKotlinComparable, CommonKoin_coreKoinExtension, CommonKtor_httpHeaders, CommonKotlinx_coroutines_coreJob, CommonKotlinContinuation, CommonKotlinContinuationInterceptor, CommonKotlinx_coroutines_coreRunnable, CommonKotlinx_serialization_coreSerializersModuleCollector, CommonKotlinx_serialization_jsonJsonNamingStrategy, CommonKotlinFunction, CommonKtor_httpHttpMessage, CommonKtor_ioByteReadChannel, CommonKtor_httpHttpMessageBuilder, CommonKtor_client_coreHttpRequest, CommonKtor_httpParameters, CommonKotlinMapEntry, CommonKtor_utilsStringValues, CommonKotlinx_coroutines_coreChildHandle, CommonKotlinx_coroutines_coreChildJob, CommonKotlinSequence, CommonKotlinx_coroutines_coreSelectClause0, CommonKtor_ioReadSession, CommonKotlinSuspendFunction1, CommonKotlinAppendable, CommonKtor_utilsStringValuesBuilder, CommonKtor_httpParametersBuilder, CommonKotlinKType, CommonKotlinx_coroutines_coreParentJob, CommonKotlinx_coroutines_coreSelectInstance, CommonKotlinx_coroutines_coreSelectClause, CommonKtor_ioObjectPool;
 
 NS_ASSUME_NONNULL_BEGIN
 #pragma clang diagnostic push
@@ -27,22 +27,22 @@ __attribute__((swift_name("KotlinBase")))
 - (instancetype)init __attribute__((unavailable));
 + (instancetype)new __attribute__((unavailable));
 + (void)initialize __attribute__((objc_requires_super));
-@end;
+@end
 
 @interface CommonBase (CommonBaseCopying) <NSCopying>
-@end;
+@end
 
 __attribute__((swift_name("KotlinMutableSet")))
 @interface CommonMutableSet<ObjectType> : NSMutableSet<ObjectType>
-@end;
+@end
 
 __attribute__((swift_name("KotlinMutableDictionary")))
 @interface CommonMutableDictionary<KeyType, ObjectType> : NSMutableDictionary<KeyType, ObjectType>
-@end;
+@end
 
 @interface NSError (NSErrorCommonKotlinException)
 @property (readonly) id _Nullable kotlinException;
-@end;
+@end
 
 __attribute__((swift_name("KotlinNumber")))
 @interface CommonNumber : NSNumber
@@ -76,84 +76,78 @@ __attribute__((swift_name("KotlinNumber")))
 + (instancetype)numberWithBool:(BOOL)value __attribute__((unavailable));
 + (instancetype)numberWithInteger:(NSInteger)value __attribute__((unavailable));
 + (instancetype)numberWithUnsignedInteger:(NSUInteger)value __attribute__((unavailable));
-@end;
+@end
 
 __attribute__((swift_name("KotlinByte")))
 @interface CommonByte : CommonNumber
 - (instancetype)initWithChar:(char)value;
 + (instancetype)numberWithChar:(char)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinUByte")))
 @interface CommonUByte : CommonNumber
 - (instancetype)initWithUnsignedChar:(unsigned char)value;
 + (instancetype)numberWithUnsignedChar:(unsigned char)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinShort")))
 @interface CommonShort : CommonNumber
 - (instancetype)initWithShort:(short)value;
 + (instancetype)numberWithShort:(short)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinUShort")))
 @interface CommonUShort : CommonNumber
 - (instancetype)initWithUnsignedShort:(unsigned short)value;
 + (instancetype)numberWithUnsignedShort:(unsigned short)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinInt")))
 @interface CommonInt : CommonNumber
 - (instancetype)initWithInt:(int)value;
 + (instancetype)numberWithInt:(int)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinUInt")))
 @interface CommonUInt : CommonNumber
 - (instancetype)initWithUnsignedInt:(unsigned int)value;
 + (instancetype)numberWithUnsignedInt:(unsigned int)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinLong")))
 @interface CommonLong : CommonNumber
 - (instancetype)initWithLongLong:(long long)value;
 + (instancetype)numberWithLongLong:(long long)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinULong")))
 @interface CommonULong : CommonNumber
 - (instancetype)initWithUnsignedLongLong:(unsigned long long)value;
 + (instancetype)numberWithUnsignedLongLong:(unsigned long long)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinFloat")))
 @interface CommonFloat : CommonNumber
 - (instancetype)initWithFloat:(float)value;
 + (instancetype)numberWithFloat:(float)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinDouble")))
 @interface CommonDouble : CommonNumber
 - (instancetype)initWithDouble:(double)value;
 + (instancetype)numberWithDouble:(double)value;
-@end;
+@end
 
 __attribute__((swift_name("KotlinBoolean")))
 @interface CommonBoolean : CommonNumber
 - (instancetype)initWithBool:(BOOL)value;
 + (instancetype)numberWithBool:(BOOL)value;
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Network")))
 @interface CommonNetwork : CommonBase
 - (instancetype)initWithId:(NSString *)id name:(NSString *)name city:(NSString *)city country:(NSString *)country latitude:(double)latitude longitude:(double)longitude __attribute__((swift_name("init(id:name:city:country:latitude:longitude:)"))) __attribute__((objc_designated_initializer));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component4 __attribute__((swift_name("component4()"))) __attribute__((deprecated("use corresponding property instead")));
-- (double)component5 __attribute__((swift_name("component5()"))) __attribute__((deprecated("use corresponding property instead")));
-- (double)component6 __attribute__((swift_name("component6()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonNetwork *)doCopyId:(NSString *)id name:(NSString *)name city:(NSString *)city country:(NSString *)country latitude:(double)latitude longitude:(double)longitude __attribute__((swift_name("doCopy(id:name:city:country:latitude:longitude:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -164,7 +158,7 @@ __attribute__((swift_name("Network")))
 @property (readonly) double latitude __attribute__((swift_name("latitude")));
 @property (readonly) double longitude __attribute__((swift_name("longitude")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("CityBikesApi")))
@@ -172,29 +166,28 @@ __attribute__((swift_name("CityBikesApi")))
 - (instancetype)initWithClient:(CommonKtor_client_coreHttpClient *)client baseUrl:(NSString *)baseUrl __attribute__((swift_name("init(client:baseUrl:)"))) __attribute__((objc_designated_initializer));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)fetchBikeShareInfoNetwork:(NSString *)network completionHandler:(void (^)(CommonNetworkResult * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("fetchBikeShareInfo(network:completionHandler:)")));
-- (CommonKotlinUnit *(^(^)(CommonKotlinUnit *(^)(CommonNetworkResult *, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError *, CommonKotlinUnit *)))(void))fetchBikeShareInfoNativeNetwork:(NSString *)network __attribute__((swift_name("fetchBikeShareInfoNative(network:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)fetchNetworkListWithCompletionHandler:(void (^)(CommonNetworkListResult * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("fetchNetworkList(completionHandler:)")));
-- (CommonKotlinUnit *(^(^)(CommonKotlinUnit *(^)(CommonNetworkListResult *, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError *, CommonKotlinUnit *)))(void))fetchNetworkListNative __attribute__((swift_name("fetchNetworkListNative()")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.Serializable
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Location")))
 @interface CommonLocation : CommonBase
 - (instancetype)initWithCity:(NSString *)city country:(NSString *)country latitude:(double)latitude longitude:(double)longitude __attribute__((swift_name("init(city:country:latitude:longitude:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonLocationCompanion *companion __attribute__((swift_name("companion")));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (double)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
-- (double)component4 __attribute__((swift_name("component4()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonLocation *)doCopyCity:(NSString *)city country:(NSString *)country latitude:(double)latitude longitude:(double)longitude __attribute__((swift_name("doCopy(city:country:latitude:longitude:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -203,7 +196,7 @@ __attribute__((swift_name("Location")))
 @property (readonly) NSString *country __attribute__((swift_name("country")));
 @property (readonly) double latitude __attribute__((swift_name("latitude")));
 @property (readonly) double longitude __attribute__((swift_name("longitude")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Location.Companion")))
@@ -213,17 +206,18 @@ __attribute__((swift_name("Location.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonLocationCompanion *shared __attribute__((swift_name("shared")));
 - (id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.Serializable
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkDTO")))
 @interface CommonNetworkDTO : CommonBase
 - (instancetype)initWithId:(NSString *)id name:(NSString *)name location:(CommonLocation *)location stations:(NSArray<CommonStation *> *)stations __attribute__((swift_name("init(id:name:location:stations:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonNetworkDTOCompanion *companion __attribute__((swift_name("companion")));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonLocation *)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSArray<CommonStation *> *)component4 __attribute__((swift_name("component4()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonNetworkDTO *)doCopyId:(NSString *)id name:(NSString *)name location:(CommonLocation *)location stations:(NSArray<CommonStation *> *)stations __attribute__((swift_name("doCopy(id:name:location:stations:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -232,7 +226,7 @@ __attribute__((swift_name("NetworkDTO")))
 @property (readonly) CommonLocation *location __attribute__((swift_name("location")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
 @property (readonly) NSArray<CommonStation *> *stations __attribute__((swift_name("stations")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkDTO.Companion")))
@@ -242,20 +236,24 @@ __attribute__((swift_name("NetworkDTO.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonNetworkDTOCompanion *shared __attribute__((swift_name("shared")));
 - (id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.Serializable
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkListResult")))
 @interface CommonNetworkListResult : CommonBase
 - (instancetype)initWithNetworks:(NSArray<CommonNetworkDTO *> *)networks __attribute__((swift_name("init(networks:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonNetworkListResultCompanion *companion __attribute__((swift_name("companion")));
-- (NSArray<CommonNetworkDTO *> *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonNetworkListResult *)doCopyNetworks:(NSArray<CommonNetworkDTO *> *)networks __attribute__((swift_name("doCopy(networks:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) NSArray<CommonNetworkDTO *> *networks __attribute__((swift_name("networks")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkListResult.Companion")))
@@ -265,20 +263,24 @@ __attribute__((swift_name("NetworkListResult.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonNetworkListResultCompanion *shared __attribute__((swift_name("shared")));
 - (id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.Serializable
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkResult")))
 @interface CommonNetworkResult : CommonBase
 - (instancetype)initWithNetwork:(CommonNetworkDTO *)network __attribute__((swift_name("init(network:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonNetworkResultCompanion *companion __attribute__((swift_name("companion")));
-- (CommonNetworkDTO *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonNetworkResult *)doCopyNetwork:(CommonNetworkDTO *)network __attribute__((swift_name("doCopy(network:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) CommonNetworkDTO *network __attribute__((swift_name("network")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkResult.Companion")))
@@ -288,19 +290,18 @@ __attribute__((swift_name("NetworkResult.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonNetworkResultCompanion *shared __attribute__((swift_name("shared")));
 - (id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.Serializable
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Station")))
 @interface CommonStation : CommonBase
 - (instancetype)initWithId:(NSString * _Nullable)id name:(NSString *)name empty_slots:(CommonInt * _Nullable)empty_slots free_bikes:(CommonInt * _Nullable)free_bikes latitude:(double)latitude longitude:(double)longitude __attribute__((swift_name("init(id:name:empty_slots:free_bikes:latitude:longitude:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonStationCompanion *companion __attribute__((swift_name("companion")));
-- (NSString * _Nullable)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonInt * _Nullable)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonInt * _Nullable)component4 __attribute__((swift_name("component4()"))) __attribute__((deprecated("use corresponding property instead")));
-- (double)component5 __attribute__((swift_name("component5()"))) __attribute__((deprecated("use corresponding property instead")));
-- (double)component6 __attribute__((swift_name("component6()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonStation *)doCopyId:(NSString * _Nullable)id name:(NSString *)name empty_slots:(CommonInt * _Nullable)empty_slots free_bikes:(CommonInt * _Nullable)free_bikes latitude:(double)latitude longitude:(double)longitude __attribute__((swift_name("doCopy(id:name:empty_slots:free_bikes:latitude:longitude:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -311,7 +312,7 @@ __attribute__((swift_name("Station")))
 @property (readonly) double latitude __attribute__((swift_name("latitude")));
 @property (readonly) double longitude __attribute__((swift_name("longitude")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Station.Companion")))
@@ -321,13 +322,13 @@ __attribute__((swift_name("Station.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonStationCompanion *shared __attribute__((swift_name("shared")));
 - (id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end;
+@end
 
 __attribute__((swift_name("Koin_coreKoinComponent")))
 @protocol CommonKoin_coreKoinComponent
 @required
 - (CommonKoin_coreKoin *)getKoin __attribute__((swift_name("getKoin()")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("CityBikesRepository")))
@@ -337,20 +338,13 @@ __attribute__((swift_name("CityBikesRepository")))
 @property (class, readonly, getter=companion) CommonCityBikesRepositoryCompanion *companion __attribute__((swift_name("companion")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)fetchBikeShareInfoNetwork:(NSString *)network completionHandler:(void (^)(NSArray<CommonStation *> * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("fetchBikeShareInfo(network:completionHandler:)")));
-- (CommonKotlinUnit *(^(^)(CommonKotlinUnit *(^)(NSArray<CommonStation *> *, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError *, CommonKotlinUnit *)))(void))fetchBikeShareInfoNativeNetwork:(NSString *)network __attribute__((swift_name("fetchBikeShareInfoNative(network:)")));
 - (id<CommonKotlinx_coroutines_coreFlow>)pollNetworkUpdatesNetwork:(NSString *)network __attribute__((swift_name("pollNetworkUpdates(network:)")));
-- (CommonKotlinUnit *(^(^)(CommonKotlinUnit *(^)(NSArray<CommonStation *> *, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError * _Nullable, CommonKotlinUnit *)))(void))pollNetworkUpdatesNativeNetwork:(NSString *)network __attribute__((swift_name("pollNetworkUpdatesNative(network:)")));
 @property (readonly) id<CommonKotlinx_coroutines_coreStateFlow> groupedNetworkList __attribute__((swift_name("groupedNetworkList")));
-@property (readonly) CommonKotlinUnit *(^(^groupedNetworkListNative)(CommonKotlinUnit *(^)(NSDictionary<NSString *, NSArray<CommonNetwork *> *> *, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError * _Nullable, CommonKotlinUnit *)))(void) __attribute__((swift_name("groupedNetworkListNative")));
-@property (readonly) NSDictionary<NSString *, NSArray<CommonNetwork *> *> *groupedNetworkListNativeValue __attribute__((swift_name("groupedNetworkListNativeValue")));
-@property (readonly) id<CommonKotlinx_coroutines_coreStateFlow> networkList __attribute__((swift_name("networkList")));
-@property (readonly) CommonKotlinUnit *(^(^networkListNative)(CommonKotlinUnit *(^)(NSArray<CommonNetwork *> *, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError * _Nullable, CommonKotlinUnit *)))(void) __attribute__((swift_name("networkListNative")));
-@property (readonly) NSArray<CommonNetwork *> *networkListNativeValue __attribute__((swift_name("networkListNativeValue")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("CityBikesRepository.Companion")))
@@ -359,22 +353,27 @@ __attribute__((swift_name("CityBikesRepository.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonCityBikesRepositoryCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((swift_name("Library_baseDeleteable")))
 @protocol CommonLibrary_baseDeleteable
 @required
-@end;
+@end
 
 __attribute__((swift_name("Library_baseBaseRealmObject")))
 @protocol CommonLibrary_baseBaseRealmObject <CommonLibrary_baseDeleteable>
 @required
-@end;
+@end
+
+__attribute__((swift_name("Library_baseTypedRealmObject")))
+@protocol CommonLibrary_baseTypedRealmObject <CommonLibrary_baseBaseRealmObject>
+@required
+@end
 
 __attribute__((swift_name("Library_baseRealmObject")))
-@protocol CommonLibrary_baseRealmObject <CommonLibrary_baseBaseRealmObject>
+@protocol CommonLibrary_baseRealmObject <CommonLibrary_baseTypedRealmObject>
 @required
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkDb")))
@@ -382,13 +381,16 @@ __attribute__((swift_name("NetworkDb")))
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
 @property (class, readonly, getter=companion) CommonNetworkDbCompanion *companion __attribute__((swift_name("companion")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
 @property NSString *city __attribute__((swift_name("city")));
 @property NSString *country __attribute__((swift_name("country")));
 @property NSString *id __attribute__((swift_name("id")));
 @property double latitude __attribute__((swift_name("latitude")));
 @property double longitude __attribute__((swift_name("longitude")));
 @property NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("NetworkDb.Companion")))
@@ -399,18 +401,83 @@ __attribute__((swift_name("NetworkDb.Companion")))
 @property (class, readonly, getter=shared) CommonNetworkDbCompanion *shared __attribute__((swift_name("shared")));
 - (id)io_realm_kotlin_newInstance __attribute__((swift_name("io_realm_kotlin_newInstance()")));
 - (id)io_realm_kotlin_schema __attribute__((swift_name("io_realm_kotlin_schema()")));
-@end;
+@end
+
+__attribute__((swift_name("Kmm_viewmodel_coreKMMViewModel")))
+@interface CommonKmm_viewmodel_coreKMMViewModel : CommonBase
+- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
++ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
+- (void)onCleared __attribute__((swift_name("onCleared()")));
+@property (readonly) id<KMMVMViewModelScope> viewModelScope __attribute__((swift_name("viewModelScope")));
+@end
+
+__attribute__((swift_name("CountriesViewModelShared")))
+@interface CommonCountriesViewModelShared : CommonKmm_viewmodel_coreKMMViewModel <CommonKoin_coreKoinComponent>
+- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
++ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("Country")))
+@interface CommonCountry : CommonBase
+- (instancetype)initWithCode:(NSString *)code displayName:(NSString *)displayName __attribute__((swift_name("init(code:displayName:)"))) __attribute__((objc_designated_initializer));
+- (CommonCountry *)doCopyCode:(NSString *)code displayName:(NSString *)displayName __attribute__((swift_name("doCopy(code:displayName:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) NSString *code __attribute__((swift_name("code")));
+@property (readonly) NSString *displayName __attribute__((swift_name("displayName")));
+@end
+
+__attribute__((swift_name("NetworksViewModelShared")))
+@interface CommonNetworksViewModelShared : CommonKmm_viewmodel_coreKMMViewModel <CommonKoin_coreKoinComponent>
+- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
++ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
+
+/**
+ * Set country code to show bike networks for
+ */
+- (void)setCountryCodeCountryCode:(NSString *)countryCode __attribute__((swift_name("setCountryCode(countryCode:)")));
+@end
+
+__attribute__((swift_name("StationsViewModelShared")))
+@interface CommonStationsViewModelShared : CommonKmm_viewmodel_coreKMMViewModel <CommonKoin_coreKoinComponent>
+- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
++ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
+
+/**
+ * Set bike share network
+ */
+- (void)setNetworkNetworkId:(NSString *)networkId __attribute__((swift_name("setNetwork(networkId:)")));
+@end
 
 @interface CommonStation (Extensions)
 - (int32_t)freeBikes __attribute__((swift_name("freeBikes()")));
 - (int32_t)slots __attribute__((swift_name("slots()")));
-@end;
+@end
 
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("ActualKt")))
-@interface CommonActualKt : CommonBase
-+ (CommonKoin_coreModule *)platformModule __attribute__((swift_name("platformModule()")));
-@end;
+@interface CommonCountriesViewModelShared (Extensions)
+
+/**
+ * List of countries for which there are bike networks
+ */
+@property (readonly) CommonKotlinUnit *(^(^countryListFlow)(CommonKotlinUnit *(^)(NSArray<CommonCountry *> *, CommonKotlinUnit *(^)(void), CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError * _Nullable, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError *, CommonKotlinUnit *)))(void) __attribute__((swift_name("countryListFlow")));
+
+/**
+ * List of countries for which there are bike networks
+ */
+@property (readonly) NSArray<CommonCountry *> *countryList __attribute__((swift_name("countryList")));
+@end
+
+@interface CommonNetworksViewModelShared (Extensions)
+@property (readonly) CommonKotlinUnit *(^(^networkListFlow)(CommonKotlinUnit *(^)(NSArray<CommonNetwork *> *, CommonKotlinUnit *(^)(void), CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError * _Nullable, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError *, CommonKotlinUnit *)))(void) __attribute__((swift_name("networkListFlow")));
+@property (readonly) NSArray<CommonNetwork *> *networkList __attribute__((swift_name("networkList")));
+@end
+
+@interface CommonStationsViewModelShared (Extensions)
+@property (readonly) CommonKotlinUnit *(^(^stationsFlow)(CommonKotlinUnit *(^)(NSArray<CommonStation *> *, CommonKotlinUnit *(^)(void), CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError * _Nullable, CommonKotlinUnit *), CommonKotlinUnit *(^)(NSError *, CommonKotlinUnit *)))(void) __attribute__((swift_name("stationsFlow")));
+@property (readonly) NSArray<CommonStation *> *stations __attribute__((swift_name("stations")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KoinKt")))
@@ -420,19 +487,26 @@ __attribute__((swift_name("KoinKt")))
 + (CommonKotlinx_serialization_jsonJson *)createJson __attribute__((swift_name("createJson()")));
 + (CommonKoin_coreKoinApplication *)doInitKoin __attribute__((swift_name("doInitKoin()")));
 + (CommonKoin_coreKoinApplication *)doInitKoinAppDeclaration:(void (^)(CommonKoin_coreKoinApplication *))appDeclaration __attribute__((swift_name("doInitKoin(appDeclaration:)")));
-@end;
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("ActualKt")))
+@interface CommonActualKt : CommonBase
++ (NSString *)getCountryNameCountryCode:(NSString *)countryCode __attribute__((swift_name("getCountryName(countryCode:)")));
++ (CommonKoin_coreModule *)platformModule __attribute__((swift_name("platformModule()")));
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreCoroutineScope")))
 @protocol CommonKotlinx_coroutines_coreCoroutineScope
 @required
 @property (readonly) id<CommonKotlinCoroutineContext> coroutineContext __attribute__((swift_name("coroutineContext")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_ioCloseable")))
 @protocol CommonKtor_ioCloseable
 @required
 - (void)close __attribute__((swift_name("close()")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpClient")))
@@ -451,87 +525,87 @@ __attribute__((swift_name("Ktor_client_coreHttpClient")))
 @property (readonly) CommonKtor_client_coreHttpRequestPipeline *requestPipeline __attribute__((swift_name("requestPipeline")));
 @property (readonly) CommonKtor_client_coreHttpResponsePipeline *responsePipeline __attribute__((swift_name("responsePipeline")));
 @property (readonly) CommonKtor_client_coreHttpSendPipeline *sendPipeline __attribute__((swift_name("sendPipeline")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinThrowable")))
 @interface CommonKotlinThrowable : CommonBase
-- (instancetype)initWithMessage:(NSString * _Nullable)message __attribute__((swift_name("init(message:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithCause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(cause:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
+- (instancetype)initWithMessage:(NSString * _Nullable)message __attribute__((swift_name("init(message:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithCause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(cause:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
+
+/**
+ * @note annotations
+ *   kotlin.experimental.ExperimentalNativeApi
+*/
 - (CommonKotlinArray<NSString *> *)getStackTrace __attribute__((swift_name("getStackTrace()")));
 - (void)printStackTrace __attribute__((swift_name("printStackTrace()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) CommonKotlinThrowable * _Nullable cause __attribute__((swift_name("cause")));
 @property (readonly) NSString * _Nullable message __attribute__((swift_name("message")));
 - (NSError *)asError __attribute__((swift_name("asError()")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinException")))
 @interface CommonKotlinException : CommonKotlinThrowable
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
 - (instancetype)initWithMessage:(NSString * _Nullable)message __attribute__((swift_name("init(message:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithCause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(cause:)"))) __attribute__((objc_designated_initializer));
-@end;
+- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
+@end
 
 __attribute__((swift_name("KotlinRuntimeException")))
 @interface CommonKotlinRuntimeException : CommonKotlinException
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
 - (instancetype)initWithMessage:(NSString * _Nullable)message __attribute__((swift_name("init(message:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithCause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(cause:)"))) __attribute__((objc_designated_initializer));
-@end;
+- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
+@end
 
 __attribute__((swift_name("KotlinIllegalStateException")))
 @interface CommonKotlinIllegalStateException : CommonKotlinRuntimeException
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
 - (instancetype)initWithMessage:(NSString * _Nullable)message __attribute__((swift_name("init(message:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithCause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(cause:)"))) __attribute__((objc_designated_initializer));
-@end;
+- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.4")
+*/
 __attribute__((swift_name("KotlinCancellationException")))
 @interface CommonKotlinCancellationException : CommonKotlinIllegalStateException
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
 - (instancetype)initWithMessage:(NSString * _Nullable)message __attribute__((swift_name("init(message:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithCause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(cause:)"))) __attribute__((objc_designated_initializer));
-@end;
-
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("KotlinUnit")))
-@interface CommonKotlinUnit : CommonBase
-+ (instancetype)alloc __attribute__((unavailable));
-+ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
-+ (instancetype)unit __attribute__((swift_name("init()")));
-@property (class, readonly, getter=shared) CommonKotlinUnit *shared __attribute__((swift_name("shared")));
-- (NSString *)description __attribute__((swift_name("description()")));
-@end;
+- (instancetype)initWithMessage:(NSString * _Nullable)message cause:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("init(message:cause:)"))) __attribute__((objc_designated_initializer));
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreSerializationStrategy")))
 @protocol CommonKotlinx_serialization_coreSerializationStrategy
 @required
 - (void)serializeEncoder:(id<CommonKotlinx_serialization_coreEncoder>)encoder value:(id _Nullable)value __attribute__((swift_name("serialize(encoder:value:)")));
 @property (readonly) id<CommonKotlinx_serialization_coreSerialDescriptor> descriptor __attribute__((swift_name("descriptor")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreDeserializationStrategy")))
 @protocol CommonKotlinx_serialization_coreDeserializationStrategy
 @required
 - (id _Nullable)deserializeDecoder:(id<CommonKotlinx_serialization_coreDecoder>)decoder __attribute__((swift_name("deserialize(decoder:)")));
 @property (readonly) id<CommonKotlinx_serialization_coreSerialDescriptor> descriptor __attribute__((swift_name("descriptor")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreKSerializer")))
 @protocol CommonKotlinx_serialization_coreKSerializer <CommonKotlinx_serialization_coreSerializationStrategy, CommonKotlinx_serialization_coreDeserializationStrategy>
 @required
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreKoin")))
@@ -547,13 +621,13 @@ __attribute__((swift_name("Koin_coreKoin")))
 - (void)declareInstance:(id _Nullable)instance qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier secondaryTypes:(NSArray<id<CommonKotlinKClass>> *)secondaryTypes allowOverride:(BOOL)allowOverride __attribute__((swift_name("declare(instance:qualifier:secondaryTypes:allowOverride:)")));
 - (void)deletePropertyKey:(NSString *)key __attribute__((swift_name("deleteProperty(key:)")));
 - (void)deleteScopeScopeId:(NSString *)scopeId __attribute__((swift_name("deleteScope(scopeId:)")));
-- (id _Nullable)getClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("get(clazz:qualifier:parameters:)")));
 - (id)getQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("get(qualifier:parameters:)")));
+- (id _Nullable)getClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("get(clazz:qualifier:parameters:)")));
 - (NSArray<id> *)getAll __attribute__((swift_name("getAll()")));
 - (CommonKoin_coreScope *)getOrCreateScopeScopeId:(NSString *)scopeId __attribute__((swift_name("getOrCreateScope(scopeId:)")));
 - (CommonKoin_coreScope *)getOrCreateScopeScopeId:(NSString *)scopeId qualifier:(id<CommonKoin_coreQualifier>)qualifier source:(id _Nullable)source __attribute__((swift_name("getOrCreateScope(scopeId:qualifier:source:)")));
-- (id _Nullable)getOrNullClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("getOrNull(clazz:qualifier:parameters:)")));
 - (id _Nullable)getOrNullQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("getOrNull(qualifier:parameters:)")));
+- (id _Nullable)getOrNullClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("getOrNull(clazz:qualifier:parameters:)")));
 - (id _Nullable)getPropertyKey:(NSString *)key __attribute__((swift_name("getProperty(key:)")));
 - (id)getPropertyKey:(NSString *)key defaultValue:(id)defaultValue __attribute__((swift_name("getProperty(key:defaultValue:)")));
 - (CommonKoin_coreScope *)getScopeScopeId:(NSString *)scopeId __attribute__((swift_name("getScope(scopeId:)")));
@@ -564,93 +638,110 @@ __attribute__((swift_name("Koin_coreKoin")))
 - (void)setPropertyKey:(NSString *)key value:(id)value __attribute__((swift_name("setProperty(key:value:)")));
 - (void)setupLoggerLogger:(CommonKoin_coreLogger *)logger __attribute__((swift_name("setupLogger(logger:)")));
 - (void)unloadModulesModules:(NSArray<CommonKoin_coreModule *> *)modules __attribute__((swift_name("unloadModules(modules:)")));
+@property (readonly) CommonKoin_coreExtensionManager *extensionManager __attribute__((swift_name("extensionManager")));
 @property (readonly) CommonKoin_coreInstanceRegistry *instanceRegistry __attribute__((swift_name("instanceRegistry")));
 @property (readonly) CommonKoin_coreLogger *logger __attribute__((swift_name("logger")));
 @property (readonly) CommonKoin_corePropertyRegistry *propertyRegistry __attribute__((swift_name("propertyRegistry")));
 @property (readonly) CommonKoin_coreScopeRegistry *scopeRegistry __attribute__((swift_name("scopeRegistry")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreFlow")))
 @protocol CommonKotlinx_coroutines_coreFlow
 @required
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)collectCollector:(id<CommonKotlinx_coroutines_coreFlowCollector>)collector completionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("collect(collector:completionHandler:)")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreSharedFlow")))
 @protocol CommonKotlinx_coroutines_coreSharedFlow <CommonKotlinx_coroutines_coreFlow>
 @required
 @property (readonly) NSArray<id> *replayCache __attribute__((swift_name("replayCache")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreStateFlow")))
 @protocol CommonKotlinx_coroutines_coreStateFlow <CommonKotlinx_coroutines_coreSharedFlow>
 @required
 @property (readonly) id _Nullable value __attribute__((swift_name("value")));
-@end;
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("KotlinUnit")))
+@interface CommonKotlinUnit : CommonBase
++ (instancetype)alloc __attribute__((unavailable));
++ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
++ (instancetype)unit __attribute__((swift_name("init()")));
+@property (class, readonly, getter=shared) CommonKotlinUnit *shared __attribute__((swift_name("shared")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreModule")))
 @interface CommonKoin_coreModule : CommonBase
 - (instancetype)initWith_createdAtStart:(BOOL)_createdAtStart __attribute__((swift_name("init(_createdAtStart:)"))) __attribute__((objc_designated_initializer));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
-- (CommonKotlinPair<CommonKoin_coreModule *, CommonKoin_coreInstanceFactory<id> *> *)factoryQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("factory(qualifier:definition:)")));
+- (CommonKoin_coreKoinDefinition<id> *)factoryQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("factory(qualifier:definition:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (void)includesModule:(CommonKotlinArray<CommonKoin_coreModule *> *)module __attribute__((swift_name("includes(module:)")));
 - (void)includesModule_:(NSArray<CommonKoin_coreModule *> *)module __attribute__((swift_name("includes(module_:)")));
+- (void)indexPrimaryTypeInstanceFactory:(CommonKoin_coreInstanceFactory<id> *)instanceFactory __attribute__((swift_name("indexPrimaryType(instanceFactory:)")));
+- (void)indexSecondaryTypesInstanceFactory:(CommonKoin_coreInstanceFactory<id> *)instanceFactory __attribute__((swift_name("indexSecondaryTypes(instanceFactory:)")));
 - (NSArray<CommonKoin_coreModule *> *)plusModules:(NSArray<CommonKoin_coreModule *> *)modules __attribute__((swift_name("plus(modules:)")));
 - (NSArray<CommonKoin_coreModule *> *)plusModule:(CommonKoin_coreModule *)module __attribute__((swift_name("plus(module:)")));
-- (void)scopeQualifier:(id<CommonKoin_coreQualifier>)qualifier scopeSet:(void (^)(CommonKoin_coreScopeDSL *))scopeSet __attribute__((swift_name("scope(qualifier:scopeSet:)")));
+- (void)prepareForCreationAtStartInstanceFactory:(CommonKoin_coreSingleInstanceFactory<id> *)instanceFactory __attribute__((swift_name("prepareForCreationAtStart(instanceFactory:)")));
 - (void)scopeScopeSet:(void (^)(CommonKoin_coreScopeDSL *))scopeSet __attribute__((swift_name("scope(scopeSet:)")));
-- (CommonKotlinPair<CommonKoin_coreModule *, CommonKoin_coreInstanceFactory<id> *> *)singleQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier createdAtStart:(BOOL)createdAtStart definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("single(qualifier:createdAtStart:definition:)")));
+- (void)scopeQualifier:(id<CommonKoin_coreQualifier>)qualifier scopeSet:(void (^)(CommonKoin_coreScopeDSL *))scopeSet __attribute__((swift_name("scope(qualifier:scopeSet:)")));
+- (CommonKoin_coreKoinDefinition<id> *)singleQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier createdAtStart:(BOOL)createdAtStart definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("single(qualifier:createdAtStart:definition:)")));
 @property (readonly) CommonMutableSet<CommonKoin_coreSingleInstanceFactory<id> *> *eagerInstances __attribute__((swift_name("eagerInstances")));
 @property (readonly) NSString *id __attribute__((swift_name("id")));
+@property (readonly) NSMutableArray<CommonKoin_coreModule *> *includedModules __attribute__((swift_name("includedModules")));
 @property (readonly) BOOL isLoaded __attribute__((swift_name("isLoaded")));
-@end;
+@property (readonly) CommonMutableDictionary<NSString *, CommonKoin_coreInstanceFactory<id> *> *mappings __attribute__((swift_name("mappings")));
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpClientEngine")))
 @protocol CommonKtor_client_coreHttpClientEngine <CommonKotlinx_coroutines_coreCoroutineScope, CommonKtor_ioCloseable>
 @required
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)executeData:(CommonKtor_client_coreHttpRequestData *)data completionHandler:(void (^)(CommonKtor_client_coreHttpResponseData * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("execute(data:completionHandler:)")));
 - (void)installClient:(CommonKtor_client_coreHttpClient *)client __attribute__((swift_name("install(client:)")));
 @property (readonly) CommonKtor_client_coreHttpClientEngineConfig *config __attribute__((swift_name("config")));
 @property (readonly) CommonKotlinx_coroutines_coreCoroutineDispatcher *dispatcher __attribute__((swift_name("dispatcher")));
 @property (readonly) NSSet<id<CommonKtor_client_coreHttpClientEngineCapability>> *supportedCapabilities __attribute__((swift_name("supportedCapabilities")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreSerialFormat")))
 @protocol CommonKotlinx_serialization_coreSerialFormat
 @required
 @property (readonly) CommonKotlinx_serialization_coreSerializersModule *serializersModule __attribute__((swift_name("serializersModule")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreStringFormat")))
 @protocol CommonKotlinx_serialization_coreStringFormat <CommonKotlinx_serialization_coreSerialFormat>
 @required
 - (id _Nullable)decodeFromStringDeserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer string:(NSString *)string __attribute__((swift_name("decodeFromString(deserializer:string:)")));
 - (NSString *)encodeToStringSerializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeToString(serializer:value:)")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_jsonJson")))
 @interface CommonKotlinx_serialization_jsonJson : CommonBase <CommonKotlinx_serialization_coreStringFormat>
 @property (class, readonly, getter=companion) CommonKotlinx_serialization_jsonJsonDefault *companion __attribute__((swift_name("companion")));
 - (id _Nullable)decodeFromJsonElementDeserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer element:(CommonKotlinx_serialization_jsonJsonElement *)element __attribute__((swift_name("decodeFromJsonElement(deserializer:element:)")));
+- (id _Nullable)decodeFromStringString:(NSString *)string __attribute__((swift_name("decodeFromString(string:)")));
 - (id _Nullable)decodeFromStringDeserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer string:(NSString *)string __attribute__((swift_name("decodeFromString(deserializer:string:)")));
 - (CommonKotlinx_serialization_jsonJsonElement *)encodeToJsonElementSerializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeToJsonElement(serializer:value:)")));
 - (NSString *)encodeToStringSerializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeToString(serializer:value:)")));
 - (CommonKotlinx_serialization_jsonJsonElement *)parseToJsonElementString:(NSString *)string __attribute__((swift_name("parseToJsonElement(string:)")));
 @property (readonly) CommonKotlinx_serialization_jsonJsonConfiguration *configuration __attribute__((swift_name("configuration")));
 @property (readonly) CommonKotlinx_serialization_coreSerializersModule *serializersModule __attribute__((swift_name("serializersModule")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreKoinApplication")))
@@ -665,11 +756,14 @@ __attribute__((swift_name("Koin_coreKoinApplication")))
 - (CommonKoin_coreKoinApplication *)modulesModules__:(CommonKoin_coreModule *)modules __attribute__((swift_name("modules(modules__:)")));
 - (CommonKoin_coreKoinApplication *)printLoggerLevel:(CommonKoin_coreLevel *)level __attribute__((swift_name("printLogger(level:)")));
 - (CommonKoin_coreKoinApplication *)propertiesValues:(NSDictionary<NSString *, id> *)values __attribute__((swift_name("properties(values:)")));
-- (void)unloadModulesModules:(NSArray<CommonKoin_coreModule *> *)modules __attribute__((swift_name("unloadModules(modules:)")));
-- (void)unloadModulesModule:(CommonKoin_coreModule *)module __attribute__((swift_name("unloadModules(module:)")));
 @property (readonly) CommonKoin_coreKoin *koin __attribute__((swift_name("koin")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.3")
+*/
 __attribute__((swift_name("KotlinCoroutineContext")))
 @protocol CommonKotlinCoroutineContext
 @required
@@ -677,7 +771,7 @@ __attribute__((swift_name("KotlinCoroutineContext")))
 - (id<CommonKotlinCoroutineContextElement> _Nullable)getKey:(id<CommonKotlinCoroutineContextKey>)key __attribute__((swift_name("get(key:)")));
 - (id<CommonKotlinCoroutineContext>)minusKeyKey:(id<CommonKotlinCoroutineContextKey>)key __attribute__((swift_name("minusKey(key:)")));
 - (id<CommonKotlinCoroutineContext>)plusContext:(id<CommonKotlinCoroutineContext>)context __attribute__((swift_name("plus(context:)")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpClientEngineConfig")))
 @interface CommonKtor_client_coreHttpClientEngineConfig : CommonBase
@@ -686,7 +780,7 @@ __attribute__((swift_name("Ktor_client_coreHttpClientEngineConfig")))
 @property BOOL pipelining __attribute__((swift_name("pipelining")));
 @property CommonKtor_client_coreProxyConfig * _Nullable proxy __attribute__((swift_name("proxy")));
 @property int32_t threadsCount __attribute__((swift_name("threadsCount")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpClientConfig")))
@@ -703,12 +797,12 @@ __attribute__((swift_name("Ktor_client_coreHttpClientConfig")))
 @property BOOL expectSuccess __attribute__((swift_name("expectSuccess")));
 @property BOOL followRedirects __attribute__((swift_name("followRedirects")));
 @property BOOL useDefaultTransformers __attribute__((swift_name("useDefaultTransformers")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpClientEngineCapability")))
 @protocol CommonKtor_client_coreHttpClientEngineCapability
 @required
-@end;
+@end
 
 __attribute__((swift_name("Ktor_utilsAttributes")))
 @protocol CommonKtor_utilsAttributes
@@ -722,7 +816,7 @@ __attribute__((swift_name("Ktor_utilsAttributes")))
 - (id)takeKey:(CommonKtor_utilsAttributeKey<id> *)key __attribute__((swift_name("take(key:)")));
 - (id _Nullable)takeOrNullKey:(CommonKtor_utilsAttributeKey<id> *)key __attribute__((swift_name("takeOrNull(key:)")));
 @property (readonly) NSArray<CommonKtor_utilsAttributeKey<id> *> *allKeys __attribute__((swift_name("allKeys")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_eventsEvents")))
@@ -732,18 +826,18 @@ __attribute__((swift_name("Ktor_eventsEvents")))
 - (void)raiseDefinition:(CommonKtor_eventsEventDefinition<id> *)definition value:(id _Nullable)value __attribute__((swift_name("raise(definition:value:)")));
 - (id<CommonKotlinx_coroutines_coreDisposableHandle>)subscribeDefinition:(CommonKtor_eventsEventDefinition<id> *)definition handler:(void (^)(id _Nullable))handler __attribute__((swift_name("subscribe(definition:handler:)")));
 - (void)unsubscribeDefinition:(CommonKtor_eventsEventDefinition<id> *)definition handler:(void (^)(id _Nullable))handler __attribute__((swift_name("unsubscribe(definition:handler:)")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_utilsPipeline")))
 @interface CommonKtor_utilsPipeline<TSubject, TContext> : CommonBase
-- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithPhases:(CommonKotlinArray<CommonKtor_utilsPipelinePhase *> *)phases __attribute__((swift_name("init(phases:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer));
 - (void)addPhasePhase:(CommonKtor_utilsPipelinePhase *)phase __attribute__((swift_name("addPhase(phase:)")));
 - (void)afterIntercepted __attribute__((swift_name("afterIntercepted()")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)executeContext:(TContext)context subject:(TSubject)subject completionHandler:(void (^)(TSubject _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("execute(context:subject:completionHandler:)")));
 - (void)insertPhaseAfterReference:(CommonKtor_utilsPipelinePhase *)reference phase:(CommonKtor_utilsPipelinePhase *)phase __attribute__((swift_name("insertPhaseAfter(reference:phase:)")));
@@ -757,47 +851,47 @@ __attribute__((swift_name("Ktor_utilsPipeline")))
 @property (readonly) BOOL developmentMode __attribute__((swift_name("developmentMode")));
 @property (readonly) BOOL isEmpty __attribute__((swift_name("isEmpty")));
 @property (readonly) NSArray<CommonKtor_utilsPipelinePhase *> *items __attribute__((swift_name("items")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpReceivePipeline")))
 @interface CommonKtor_client_coreHttpReceivePipeline : CommonKtor_utilsPipeline<CommonKtor_client_coreHttpResponse *, CommonKotlinUnit *>
 - (instancetype)initWithDevelopmentMode:(BOOL)developmentMode __attribute__((swift_name("init(developmentMode:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 - (instancetype)initWithPhases:(CommonKotlinArray<CommonKtor_utilsPipelinePhase *> *)phases __attribute__((swift_name("init(phases:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly, getter=companion) CommonKtor_client_coreHttpReceivePipelinePhases *companion __attribute__((swift_name("companion")));
 @property (readonly) BOOL developmentMode __attribute__((swift_name("developmentMode")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpRequestPipeline")))
 @interface CommonKtor_client_coreHttpRequestPipeline : CommonKtor_utilsPipeline<id, CommonKtor_client_coreHttpRequestBuilder *>
 - (instancetype)initWithDevelopmentMode:(BOOL)developmentMode __attribute__((swift_name("init(developmentMode:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 - (instancetype)initWithPhases:(CommonKotlinArray<CommonKtor_utilsPipelinePhase *> *)phases __attribute__((swift_name("init(phases:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly, getter=companion) CommonKtor_client_coreHttpRequestPipelinePhases *companion __attribute__((swift_name("companion")));
 @property (readonly) BOOL developmentMode __attribute__((swift_name("developmentMode")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpResponsePipeline")))
 @interface CommonKtor_client_coreHttpResponsePipeline : CommonKtor_utilsPipeline<CommonKtor_client_coreHttpResponseContainer *, CommonKtor_client_coreHttpClientCall *>
 - (instancetype)initWithDevelopmentMode:(BOOL)developmentMode __attribute__((swift_name("init(developmentMode:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 - (instancetype)initWithPhases:(CommonKotlinArray<CommonKtor_utilsPipelinePhase *> *)phases __attribute__((swift_name("init(phases:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly, getter=companion) CommonKtor_client_coreHttpResponsePipelinePhases *companion __attribute__((swift_name("companion")));
 @property (readonly) BOOL developmentMode __attribute__((swift_name("developmentMode")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpSendPipeline")))
 @interface CommonKtor_client_coreHttpSendPipeline : CommonKtor_utilsPipeline<id, CommonKtor_client_coreHttpRequestBuilder *>
 - (instancetype)initWithDevelopmentMode:(BOOL)developmentMode __attribute__((swift_name("init(developmentMode:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 - (instancetype)initWithPhases:(CommonKotlinArray<CommonKtor_utilsPipelinePhase *> *)phases __attribute__((swift_name("init(phases:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
+- (instancetype)initWithPhase:(CommonKtor_utilsPipelinePhase *)phase interceptors:(NSArray<id<CommonKotlinSuspendFunction2>> *)interceptors __attribute__((swift_name("init(phase:interceptors:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly, getter=companion) CommonKtor_client_coreHttpSendPipelinePhases *companion __attribute__((swift_name("companion")));
 @property (readonly) BOOL developmentMode __attribute__((swift_name("developmentMode")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinArray")))
@@ -809,7 +903,7 @@ __attribute__((swift_name("KotlinArray")))
 - (id<CommonKotlinIterator>)iterator __attribute__((swift_name("iterator()")));
 - (void)setIndex:(int32_t)index value:(T _Nullable)value __attribute__((swift_name("set(index:value:)")));
 @property (readonly) int32_t size __attribute__((swift_name("size")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreEncoder")))
 @protocol CommonKotlinx_serialization_coreEncoder
@@ -822,33 +916,98 @@ __attribute__((swift_name("Kotlinx_serialization_coreEncoder")))
 - (void)encodeDoubleValue:(double)value __attribute__((swift_name("encodeDouble(value:)")));
 - (void)encodeEnumEnumDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)enumDescriptor index:(int32_t)index __attribute__((swift_name("encodeEnum(enumDescriptor:index:)")));
 - (void)encodeFloatValue:(float)value __attribute__((swift_name("encodeFloat(value:)")));
-- (id<CommonKotlinx_serialization_coreEncoder>)encodeInlineInlineDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)inlineDescriptor __attribute__((swift_name("encodeInline(inlineDescriptor:)")));
+- (id<CommonKotlinx_serialization_coreEncoder>)encodeInlineDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor __attribute__((swift_name("encodeInline(descriptor:)")));
 - (void)encodeIntValue:(int32_t)value __attribute__((swift_name("encodeInt(value:)")));
 - (void)encodeLongValue:(int64_t)value __attribute__((swift_name("encodeLong(value:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (void)encodeNotNullMark __attribute__((swift_name("encodeNotNullMark()")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (void)encodeNull __attribute__((swift_name("encodeNull()")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (void)encodeNullableSerializableValueSerializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeNullableSerializableValue(serializer:value:)")));
 - (void)encodeSerializableValueSerializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeSerializableValue(serializer:value:)")));
 - (void)encodeShortValue:(int16_t)value __attribute__((swift_name("encodeShort(value:)")));
 - (void)encodeStringValue:(NSString *)value __attribute__((swift_name("encodeString(value:)")));
 @property (readonly) CommonKotlinx_serialization_coreSerializersModule *serializersModule __attribute__((swift_name("serializersModule")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreSerialDescriptor")))
 @protocol CommonKotlinx_serialization_coreSerialDescriptor
 @required
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (NSArray<id<CommonKotlinAnnotation>> *)getElementAnnotationsIndex:(int32_t)index __attribute__((swift_name("getElementAnnotations(index:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (id<CommonKotlinx_serialization_coreSerialDescriptor>)getElementDescriptorIndex:(int32_t)index __attribute__((swift_name("getElementDescriptor(index:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (int32_t)getElementIndexName:(NSString *)name __attribute__((swift_name("getElementIndex(name:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (NSString *)getElementNameIndex:(int32_t)index __attribute__((swift_name("getElementName(index:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (BOOL)isElementOptionalIndex:(int32_t)index __attribute__((swift_name("isElementOptional(index:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) NSArray<id<CommonKotlinAnnotation>> *annotations __attribute__((swift_name("annotations")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) int32_t elementsCount __attribute__((swift_name("elementsCount")));
 @property (readonly) BOOL isInline __attribute__((swift_name("isInline")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) BOOL isNullable __attribute__((swift_name("isNullable")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) CommonKotlinx_serialization_coreSerialKind *kind __attribute__((swift_name("kind")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) NSString *serialName __attribute__((swift_name("serialName")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreDecoder")))
 @protocol CommonKotlinx_serialization_coreDecoder
@@ -860,23 +1019,38 @@ __attribute__((swift_name("Kotlinx_serialization_coreDecoder")))
 - (double)decodeDouble __attribute__((swift_name("decodeDouble()")));
 - (int32_t)decodeEnumEnumDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)enumDescriptor __attribute__((swift_name("decodeEnum(enumDescriptor:)")));
 - (float)decodeFloat __attribute__((swift_name("decodeFloat()")));
-- (id<CommonKotlinx_serialization_coreDecoder>)decodeInlineInlineDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)inlineDescriptor __attribute__((swift_name("decodeInline(inlineDescriptor:)")));
+- (id<CommonKotlinx_serialization_coreDecoder>)decodeInlineDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor __attribute__((swift_name("decodeInline(descriptor:)")));
 - (int32_t)decodeInt __attribute__((swift_name("decodeInt()")));
 - (int64_t)decodeLong __attribute__((swift_name("decodeLong()")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (BOOL)decodeNotNullMark __attribute__((swift_name("decodeNotNullMark()")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (CommonKotlinNothing * _Nullable)decodeNull __attribute__((swift_name("decodeNull()")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (id _Nullable)decodeNullableSerializableValueDeserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer __attribute__((swift_name("decodeNullableSerializableValue(deserializer:)")));
 - (id _Nullable)decodeSerializableValueDeserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer __attribute__((swift_name("decodeSerializableValue(deserializer:)")));
 - (int16_t)decodeShort __attribute__((swift_name("decodeShort()")));
 - (NSString *)decodeString __attribute__((swift_name("decodeString()")));
 @property (readonly) CommonKotlinx_serialization_coreSerializersModule *serializersModule __attribute__((swift_name("serializersModule")));
-@end;
+@end
 
 __attribute__((swift_name("Koin_coreLockable")))
 @interface CommonKoin_coreLockable : CommonBase
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreScope")))
@@ -885,19 +1059,16 @@ __attribute__((swift_name("Koin_coreScope")))
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 + (instancetype)new __attribute__((unavailable));
 - (void)close __attribute__((swift_name("close()")));
-- (id<CommonKoin_coreQualifier>)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (BOOL)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKoin_coreScope *)doCopyScopeQualifier:(id<CommonKoin_coreQualifier>)scopeQualifier id:(NSString *)id isRoot:(BOOL)isRoot _koin:(CommonKoin_coreKoin *)_koin __attribute__((swift_name("doCopy(scopeQualifier:id:isRoot:_koin:)")));
 - (void)declareInstance:(id _Nullable)instance qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier secondaryTypes:(NSArray<id<CommonKotlinKClass>> *)secondaryTypes allowOverride:(BOOL)allowOverride __attribute__((swift_name("declare(instance:qualifier:secondaryTypes:allowOverride:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
-- (id _Nullable)getClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("get(clazz:qualifier:parameters:)")));
 - (id)getQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("get(qualifier:parameters:)")));
+- (id _Nullable)getClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("get(clazz:qualifier:parameters:)")));
 - (NSArray<id> *)getAll __attribute__((swift_name("getAll()")));
 - (NSArray<id> *)getAllClazz:(id<CommonKotlinKClass>)clazz __attribute__((swift_name("getAll(clazz:)")));
 - (CommonKoin_coreKoin *)getKoin __attribute__((swift_name("getKoin()")));
-- (id _Nullable)getOrNullClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("getOrNull(clazz:qualifier:parameters:)")));
 - (id _Nullable)getOrNullQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("getOrNull(qualifier:parameters:)")));
+- (id _Nullable)getOrNullClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("getOrNull(clazz:qualifier:parameters:)")));
 - (id)getPropertyKey:(NSString *)key __attribute__((swift_name("getProperty(key:)")));
 - (id)getPropertyKey:(NSString *)key defaultValue:(id)defaultValue __attribute__((swift_name("getProperty(key:defaultValue:)")));
 - (id _Nullable)getPropertyOrNullKey:(NSString *)key __attribute__((swift_name("getPropertyOrNull(key:)")));
@@ -908,7 +1079,6 @@ __attribute__((swift_name("Koin_coreScope")))
 - (id<CommonKotlinLazy>)injectOrNullQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier mode:(CommonKotlinLazyThreadSafetyMode *)mode parameters:(CommonKoin_coreParametersHolder *(^ _Nullable)(void))parameters __attribute__((swift_name("injectOrNull(qualifier:mode:parameters:)")));
 - (BOOL)isNotClosed __attribute__((swift_name("isNotClosed()")));
 - (void)linkToScopes:(CommonKotlinArray<CommonKoin_coreScope *> *)scopes __attribute__((swift_name("linkTo(scopes:)")));
-- (void)refreshScopeInstanceClazz:(id<CommonKotlinKClass>)clazz qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier instance:(id)instance __attribute__((swift_name("refreshScopeInstance(clazz:qualifier:instance:)")));
 - (void)registerCallbackCallback:(id<CommonKoin_coreScopeCallback>)callback __attribute__((swift_name("registerCallback(callback:)")));
 - (NSString *)description __attribute__((swift_name("description()")));
 - (void)unlinkScopes:(CommonKotlinArray<CommonKoin_coreScope *> *)scopes __attribute__((swift_name("unlink(scopes:)")));
@@ -919,48 +1089,57 @@ __attribute__((swift_name("Koin_coreScope")))
 @property (readonly) BOOL isRoot __attribute__((swift_name("isRoot")));
 @property (readonly) CommonKoin_coreLogger *logger __attribute__((swift_name("logger")));
 @property (readonly) id<CommonKoin_coreQualifier> scopeQualifier __attribute__((swift_name("scopeQualifier")));
-@end;
+@end
 
 __attribute__((swift_name("Koin_coreKoinScopeComponent")))
 @protocol CommonKoin_coreKoinScopeComponent <CommonKoin_coreKoinComponent>
 @required
-- (void)closeScope __attribute__((swift_name("closeScope()")));
+- (void)closeScope __attribute__((swift_name("closeScope()"))) __attribute__((deprecated("not used internaly anymore")));
 @property (readonly) CommonKoin_coreScope *scope __attribute__((swift_name("scope")));
-@end;
+@end
 
 __attribute__((swift_name("Koin_coreQualifier")))
 @protocol CommonKoin_coreQualifier
 @required
 @property (readonly) NSString *value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinKDeclarationContainer")))
 @protocol CommonKotlinKDeclarationContainer
 @required
-@end;
+@end
 
 __attribute__((swift_name("KotlinKAnnotatedElement")))
 @protocol CommonKotlinKAnnotatedElement
 @required
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.1")
+*/
 __attribute__((swift_name("KotlinKClassifier")))
 @protocol CommonKotlinKClassifier
 @required
-@end;
+@end
 
 __attribute__((swift_name("KotlinKClass")))
 @protocol CommonKotlinKClass <CommonKotlinKDeclarationContainer, CommonKotlinKAnnotatedElement, CommonKotlinKClassifier>
 @required
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.1")
+*/
 - (BOOL)isInstanceValue:(id _Nullable)value __attribute__((swift_name("isInstance(value:)")));
 @property (readonly) NSString * _Nullable qualifiedName __attribute__((swift_name("qualifiedName")));
 @property (readonly) NSString * _Nullable simpleName __attribute__((swift_name("simpleName")));
-@end;
+@end
 
 __attribute__((swift_name("Koin_coreParametersHolder")))
 @interface CommonKoin_coreParametersHolder : CommonBase
-- (instancetype)initWith_values:(NSMutableArray<id> *)_values __attribute__((swift_name("init(_values:)"))) __attribute__((objc_designated_initializer));
-@property (class, readonly, getter=companion) CommonKoin_coreParametersHolderCompanion *companion __attribute__((swift_name("companion")));
+- (instancetype)initWith_values:(NSMutableArray<id> *)_values useIndexedValues:(CommonBoolean * _Nullable)useIndexedValues __attribute__((swift_name("init(_values:useIndexedValues:)"))) __attribute__((objc_designated_initializer));
 - (CommonKoin_coreParametersHolder *)addValue:(id)value __attribute__((swift_name("add(value:)")));
 - (id _Nullable)component1 __attribute__((swift_name("component1()")));
 - (id _Nullable)component2 __attribute__((swift_name("component2()")));
@@ -978,21 +1157,23 @@ __attribute__((swift_name("Koin_coreParametersHolder")))
 - (void)setI:(int32_t)i t:(id _Nullable)t __attribute__((swift_name("set(i:t:)")));
 - (int32_t)size __attribute__((swift_name("size()")));
 - (NSString *)description __attribute__((swift_name("description()")));
+@property int32_t index __attribute__((swift_name("index")));
+@property (readonly) CommonBoolean * _Nullable useIndexedValues __attribute__((swift_name("useIndexedValues")));
 @property (readonly) NSArray<id> *values __attribute__((swift_name("values")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinLazy")))
 @protocol CommonKotlinLazy
 @required
 - (BOOL)isInitialized __attribute__((swift_name("isInitialized()")));
 @property (readonly) id _Nullable value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinComparable")))
 @protocol CommonKotlinComparable
 @required
 - (int32_t)compareToOther:(id _Nullable)other __attribute__((swift_name("compareTo(other:)")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinEnum")))
 @interface CommonKotlinEnum<E> : CommonBase <CommonKotlinComparable>
@@ -1004,7 +1185,7 @@ __attribute__((swift_name("KotlinEnum")))
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
 @property (readonly) int32_t ordinal __attribute__((swift_name("ordinal")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinLazyThreadSafetyMode")))
@@ -1016,19 +1197,32 @@ __attribute__((swift_name("KotlinLazyThreadSafetyMode")))
 @property (class, readonly) CommonKotlinLazyThreadSafetyMode *publication __attribute__((swift_name("publication")));
 @property (class, readonly) CommonKotlinLazyThreadSafetyMode *none __attribute__((swift_name("none")));
 + (CommonKotlinArray<CommonKotlinLazyThreadSafetyMode *> *)values __attribute__((swift_name("values()")));
-@end;
+@property (class, readonly) NSArray<CommonKotlinLazyThreadSafetyMode *> *entries __attribute__((swift_name("entries")));
+@end
 
 __attribute__((swift_name("Koin_coreLogger")))
 @interface CommonKoin_coreLogger : CommonBase
 - (instancetype)initWithLevel:(CommonKoin_coreLevel *)level __attribute__((swift_name("init(level:)"))) __attribute__((objc_designated_initializer));
 - (void)debugMsg:(NSString *)msg __attribute__((swift_name("debug(msg:)")));
+- (void)displayLevel:(CommonKoin_coreLevel *)level msg:(NSString *)msg __attribute__((swift_name("display(level:msg:)")));
 - (void)errorMsg:(NSString *)msg __attribute__((swift_name("error(msg:)")));
 - (void)infoMsg:(NSString *)msg __attribute__((swift_name("info(msg:)")));
 - (BOOL)isAtLvl:(CommonKoin_coreLevel *)lvl __attribute__((swift_name("isAt(lvl:)")));
 - (void)logLvl:(CommonKoin_coreLevel *)lvl msg:(NSString *(^)(void))msg __attribute__((swift_name("log(lvl:msg:)")));
-- (void)logLevel:(CommonKoin_coreLevel *)level msg:(NSString *)msg __attribute__((swift_name("log(level:msg:)")));
+- (void)logLvl:(CommonKoin_coreLevel *)lvl msg_:(NSString *)msg __attribute__((swift_name("log(lvl:msg_:)")));
+- (void)warnMsg:(NSString *)msg __attribute__((swift_name("warn(msg:)")));
 @property CommonKoin_coreLevel *level __attribute__((swift_name("level")));
-@end;
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("Koin_coreExtensionManager")))
+@interface CommonKoin_coreExtensionManager : CommonBase
+- (instancetype)initWith_koin:(CommonKoin_coreKoin *)_koin __attribute__((swift_name("init(_koin:)"))) __attribute__((objc_designated_initializer));
+- (void)close __attribute__((swift_name("close()")));
+- (id<CommonKoin_coreKoinExtension>)getExtensionId:(NSString *)id __attribute__((swift_name("getExtension(id:)")));
+- (id<CommonKoin_coreKoinExtension> _Nullable)getExtensionOrNullId:(NSString *)id __attribute__((swift_name("getExtensionOrNull(id:)")));
+- (void)registerExtensionId:(NSString *)id extension:(id<CommonKoin_coreKoinExtension>)extension __attribute__((swift_name("registerExtension(id:extension:)")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreInstanceRegistry")))
@@ -1038,7 +1232,7 @@ __attribute__((swift_name("Koin_coreInstanceRegistry")))
 - (int32_t)size __attribute__((swift_name("size()")));
 @property (readonly) CommonKoin_coreKoin *_koin __attribute__((swift_name("_koin")));
 @property (readonly) NSDictionary<NSString *, CommonKoin_coreInstanceFactory<id> *> *instances __attribute__((swift_name("instances")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_corePropertyRegistry")))
@@ -1048,7 +1242,7 @@ __attribute__((swift_name("Koin_corePropertyRegistry")))
 - (void)deletePropertyKey:(NSString *)key __attribute__((swift_name("deleteProperty(key:)")));
 - (id _Nullable)getPropertyKey:(NSString *)key __attribute__((swift_name("getProperty(key:)")));
 - (void)savePropertiesProperties:(NSDictionary<NSString *, id> *)properties __attribute__((swift_name("saveProperties(properties:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreScopeRegistry")))
@@ -1058,18 +1252,30 @@ __attribute__((swift_name("Koin_coreScopeRegistry")))
 - (void)loadScopesModules:(NSSet<CommonKoin_coreModule *> *)modules __attribute__((swift_name("loadScopes(modules:)")));
 @property (readonly) CommonKoin_coreScope *rootScope __attribute__((swift_name("rootScope")));
 @property (readonly) NSSet<id<CommonKoin_coreQualifier>> *scopeDefinitions __attribute__((swift_name("scopeDefinitions")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreFlowCollector")))
 @protocol CommonKotlinx_coroutines_coreFlowCollector
 @required
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)emitValue:(id _Nullable)value completionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("emit(value:completionHandler:)")));
-@end;
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("Koin_coreKoinDefinition")))
+@interface CommonKoin_coreKoinDefinition<R> : CommonBase
+- (instancetype)initWithModule:(CommonKoin_coreModule *)module factory:(CommonKoin_coreInstanceFactory<R> *)factory __attribute__((swift_name("init(module:factory:)"))) __attribute__((objc_designated_initializer));
+- (CommonKoin_coreKoinDefinition<R> *)doCopyModule:(CommonKoin_coreModule *)module factory:(CommonKoin_coreInstanceFactory<R> *)factory __attribute__((swift_name("doCopy(module:factory:)")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
+- (NSString *)description __attribute__((swift_name("description()")));
+@property (readonly) CommonKoin_coreInstanceFactory<R> *factory __attribute__((swift_name("factory")));
+@property (readonly) CommonKoin_coreModule *module __attribute__((swift_name("module")));
+@end
 
 __attribute__((swift_name("Koin_coreInstanceFactory")))
 @interface CommonKoin_coreInstanceFactory<T> : CommonKoin_coreLockable
@@ -1080,35 +1286,12 @@ __attribute__((swift_name("Koin_coreInstanceFactory")))
 - (T _Nullable)createContext:(CommonKoin_coreInstanceContext *)context __attribute__((swift_name("create(context:)")));
 - (void)dropScope:(CommonKoin_coreScope * _Nullable)scope __attribute__((swift_name("drop(scope:)")));
 - (void)dropAll __attribute__((swift_name("dropAll()")));
+- (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (T _Nullable)getContext:(CommonKoin_coreInstanceContext *)context __attribute__((swift_name("get(context:)")));
+- (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (BOOL)isCreatedContext:(CommonKoin_coreInstanceContext * _Nullable)context __attribute__((swift_name("isCreated(context:)")));
 @property (readonly) CommonKoin_coreBeanDefinition<T> *beanDefinition __attribute__((swift_name("beanDefinition")));
-@end;
-
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("KotlinPair")))
-@interface CommonKotlinPair<__covariant A, __covariant B> : CommonBase
-- (instancetype)initWithFirst:(A _Nullable)first second:(B _Nullable)second __attribute__((swift_name("init(first:second:)"))) __attribute__((objc_designated_initializer));
-- (A _Nullable)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (B _Nullable)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonKotlinPair<A, B> *)doCopyFirst:(A _Nullable)first second:(B _Nullable)second __attribute__((swift_name("doCopy(first:second:)")));
-- (BOOL)equalsOther:(id _Nullable)other __attribute__((swift_name("equals(other:)")));
-- (int32_t)hashCode __attribute__((swift_name("hashCode()")));
-- (NSString *)toString __attribute__((swift_name("toString()")));
-@property (readonly) A _Nullable first __attribute__((swift_name("first")));
-@property (readonly) B _Nullable second __attribute__((swift_name("second")));
-@end;
-
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("Koin_coreScopeDSL")))
-@interface CommonKoin_coreScopeDSL : CommonBase
-- (instancetype)initWithScopeQualifier:(id<CommonKoin_coreQualifier>)scopeQualifier module:(CommonKoin_coreModule *)module __attribute__((swift_name("init(scopeQualifier:module:)"))) __attribute__((objc_designated_initializer));
-- (CommonKotlinPair<CommonKoin_coreModule *, CommonKoin_coreInstanceFactory<id> *> *)factoryQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("factory(qualifier:definition:)")));
-- (CommonKotlinPair<CommonKoin_coreModule *, CommonKoin_coreInstanceFactory<id> *> *)scopedQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("scoped(qualifier:definition:)")));
-- (CommonKotlinPair<CommonKoin_coreModule *, CommonKoin_coreInstanceFactory<id> *> *)singleQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("single(qualifier:definition:)"))) __attribute__((unavailable("Can't use Single in a scope. Use Scoped instead")));
-@property (readonly) CommonKoin_coreModule *module __attribute__((swift_name("module")));
-@property (readonly) id<CommonKoin_coreQualifier> scopeQualifier __attribute__((swift_name("scopeQualifier")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreSingleInstanceFactory")))
@@ -1119,7 +1302,17 @@ __attribute__((swift_name("Koin_coreSingleInstanceFactory")))
 - (void)dropAll __attribute__((swift_name("dropAll()")));
 - (T _Nullable)getContext:(CommonKoin_coreInstanceContext *)context __attribute__((swift_name("get(context:)")));
 - (BOOL)isCreatedContext:(CommonKoin_coreInstanceContext * _Nullable)context __attribute__((swift_name("isCreated(context:)")));
-@end;
+@end
+
+__attribute__((objc_subclassing_restricted))
+__attribute__((swift_name("Koin_coreScopeDSL")))
+@interface CommonKoin_coreScopeDSL : CommonBase
+- (instancetype)initWithScopeQualifier:(id<CommonKoin_coreQualifier>)scopeQualifier module:(CommonKoin_coreModule *)module __attribute__((swift_name("init(scopeQualifier:module:)"))) __attribute__((objc_designated_initializer));
+- (CommonKoin_coreKoinDefinition<id> *)factoryQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("factory(qualifier:definition:)")));
+- (CommonKoin_coreKoinDefinition<id> *)scopedQualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(id _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition __attribute__((swift_name("scoped(qualifier:definition:)")));
+@property (readonly) CommonKoin_coreModule *module __attribute__((swift_name("module")));
+@property (readonly) id<CommonKoin_coreQualifier> scopeQualifier __attribute__((swift_name("scopeQualifier")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpRequestData")))
@@ -1133,7 +1326,7 @@ __attribute__((swift_name("Ktor_client_coreHttpRequestData")))
 @property (readonly) id<CommonKtor_httpHeaders> headers __attribute__((swift_name("headers")));
 @property (readonly) CommonKtor_httpHttpMethod *method __attribute__((swift_name("method")));
 @property (readonly) CommonKtor_httpUrl *url __attribute__((swift_name("url")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpResponseData")))
@@ -1147,26 +1340,36 @@ __attribute__((swift_name("Ktor_client_coreHttpResponseData")))
 @property (readonly) CommonKtor_utilsGMTDate *responseTime __attribute__((swift_name("responseTime")));
 @property (readonly) CommonKtor_httpHttpStatusCode *statusCode __attribute__((swift_name("statusCode")));
 @property (readonly) CommonKtor_httpHttpProtocolVersion *version __attribute__((swift_name("version")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinCoroutineContextElement")))
 @protocol CommonKotlinCoroutineContextElement <CommonKotlinCoroutineContext>
 @required
 @property (readonly) id<CommonKotlinCoroutineContextKey> key __attribute__((swift_name("key")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.3")
+*/
 __attribute__((swift_name("KotlinAbstractCoroutineContextElement")))
 @interface CommonKotlinAbstractCoroutineContextElement : CommonBase <CommonKotlinCoroutineContextElement>
 - (instancetype)initWithKey:(id<CommonKotlinCoroutineContextKey>)key __attribute__((swift_name("init(key:)"))) __attribute__((objc_designated_initializer));
 @property (readonly) id<CommonKotlinCoroutineContextKey> key __attribute__((swift_name("key")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.3")
+*/
 __attribute__((swift_name("KotlinContinuationInterceptor")))
 @protocol CommonKotlinContinuationInterceptor <CommonKotlinCoroutineContextElement>
 @required
 - (id<CommonKotlinContinuation>)interceptContinuationContinuation:(id<CommonKotlinContinuation>)continuation __attribute__((swift_name("interceptContinuation(continuation:)")));
 - (void)releaseInterceptedContinuationContinuation:(id<CommonKotlinContinuation>)continuation __attribute__((swift_name("releaseInterceptedContinuation(continuation:)")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreCoroutineDispatcher")))
 @interface CommonKotlinx_coroutines_coreCoroutineDispatcher : CommonKotlinAbstractCoroutineContextElement <CommonKotlinContinuationInterceptor>
@@ -1178,19 +1381,44 @@ __attribute__((swift_name("Kotlinx_coroutines_coreCoroutineDispatcher")))
 - (void)dispatchYieldContext:(id<CommonKotlinCoroutineContext>)context block:(id<CommonKotlinx_coroutines_coreRunnable>)block __attribute__((swift_name("dispatchYield(context:block:)")));
 - (id<CommonKotlinContinuation>)interceptContinuationContinuation:(id<CommonKotlinContinuation>)continuation __attribute__((swift_name("interceptContinuation(continuation:)")));
 - (BOOL)isDispatchNeededContext:(id<CommonKotlinCoroutineContext>)context __attribute__((swift_name("isDispatchNeeded(context:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.coroutines.ExperimentalCoroutinesApi
+*/
 - (CommonKotlinx_coroutines_coreCoroutineDispatcher *)limitedParallelismParallelism:(int32_t)parallelism __attribute__((swift_name("limitedParallelism(parallelism:)")));
 - (CommonKotlinx_coroutines_coreCoroutineDispatcher *)plusOther:(CommonKotlinx_coroutines_coreCoroutineDispatcher *)other __attribute__((swift_name("plus(other:)"))) __attribute__((unavailable("Operator '+' on two CoroutineDispatcher objects is meaningless. CoroutineDispatcher is a coroutine context element and `+` is a set-sum operator for coroutine contexts. The dispatcher to the right of `+` just replaces the dispatcher to the left.")));
 - (void)releaseInterceptedContinuationContinuation:(id<CommonKotlinContinuation>)continuation __attribute__((swift_name("releaseInterceptedContinuation(continuation:)")));
 - (NSString *)description __attribute__((swift_name("description()")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreSerializersModule")))
 @interface CommonKotlinx_serialization_coreSerializersModule : CommonBase
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (void)dumpToCollector:(id<CommonKotlinx_serialization_coreSerializersModuleCollector>)collector __attribute__((swift_name("dumpTo(collector:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (id<CommonKotlinx_serialization_coreKSerializer> _Nullable)getContextualKClass:(id<CommonKotlinKClass>)kClass typeArgumentsSerializers:(NSArray<id<CommonKotlinx_serialization_coreKSerializer>> *)typeArgumentsSerializers __attribute__((swift_name("getContextual(kClass:typeArgumentsSerializers:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (id<CommonKotlinx_serialization_coreSerializationStrategy> _Nullable)getPolymorphicBaseClass:(id<CommonKotlinKClass>)baseClass value:(id)value __attribute__((swift_name("getPolymorphic(baseClass:value:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (id<CommonKotlinx_serialization_coreDeserializationStrategy> _Nullable)getPolymorphicBaseClass:(id<CommonKotlinKClass>)baseClass serializedClassName:(NSString * _Nullable)serializedClassName __attribute__((swift_name("getPolymorphic(baseClass:serializedClassName:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Kotlinx_serialization_jsonJson.Default")))
@@ -1199,12 +1427,17 @@ __attribute__((swift_name("Kotlinx_serialization_jsonJson.Default")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)default_ __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKotlinx_serialization_jsonJsonDefault *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.Serializable(with=NormalClass(value=kotlinx/serialization/json/JsonElementSerializer))
+*/
 __attribute__((swift_name("Kotlinx_serialization_jsonJsonElement")))
 @interface CommonKotlinx_serialization_jsonJsonElement : CommonBase
 @property (class, readonly, getter=companion) CommonKotlinx_serialization_jsonJsonElementCompanion *companion __attribute__((swift_name("companion")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Kotlinx_serialization_jsonJsonConfiguration")))
@@ -1215,14 +1448,30 @@ __attribute__((swift_name("Kotlinx_serialization_jsonJsonConfiguration")))
 @property (readonly) NSString *classDiscriminator __attribute__((swift_name("classDiscriminator")));
 @property (readonly) BOOL coerceInputValues __attribute__((swift_name("coerceInputValues")));
 @property (readonly) BOOL encodeDefaults __attribute__((swift_name("encodeDefaults")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) BOOL explicitNulls __attribute__((swift_name("explicitNulls")));
 @property (readonly) BOOL ignoreUnknownKeys __attribute__((swift_name("ignoreUnknownKeys")));
 @property (readonly) BOOL isLenient __attribute__((swift_name("isLenient")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
+@property (readonly) id<CommonKotlinx_serialization_jsonJsonNamingStrategy> _Nullable namingStrategy __attribute__((swift_name("namingStrategy")));
 @property (readonly) BOOL prettyPrint __attribute__((swift_name("prettyPrint")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 @property (readonly) NSString *prettyPrintIndent __attribute__((swift_name("prettyPrintIndent")));
 @property (readonly) BOOL useAlternativeNames __attribute__((swift_name("useAlternativeNames")));
 @property (readonly) BOOL useArrayPolymorphism __attribute__((swift_name("useArrayPolymorphism")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreKoinApplication.Companion")))
@@ -1232,7 +1481,7 @@ __attribute__((swift_name("Koin_coreKoinApplication.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKoin_coreKoinApplicationCompanion *shared __attribute__((swift_name("shared")));
 - (CommonKoin_coreKoinApplication *)doInit __attribute__((swift_name("doInit()")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreLevel")))
@@ -1242,15 +1491,16 @@ __attribute__((swift_name("Koin_coreLevel")))
 - (instancetype)initWithName:(NSString *)name ordinal:(int32_t)ordinal __attribute__((swift_name("init(name:ordinal:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly) CommonKoin_coreLevel *debug __attribute__((swift_name("debug")));
 @property (class, readonly) CommonKoin_coreLevel *info __attribute__((swift_name("info")));
+@property (class, readonly) CommonKoin_coreLevel *warning __attribute__((swift_name("warning")));
 @property (class, readonly) CommonKoin_coreLevel *error __attribute__((swift_name("error")));
 @property (class, readonly) CommonKoin_coreLevel *none __attribute__((swift_name("none")));
 + (CommonKotlinArray<CommonKoin_coreLevel *> *)values __attribute__((swift_name("values()")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinCoroutineContextKey")))
 @protocol CommonKotlinCoroutineContextKey
 @required
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreProxyConfig")))
@@ -1258,7 +1508,7 @@ __attribute__((swift_name("Ktor_client_coreProxyConfig")))
 - (instancetype)initWithUrl:(CommonKtor_httpUrl *)url __attribute__((swift_name("init(url:)"))) __attribute__((objc_designated_initializer));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) CommonKtor_httpUrl *url __attribute__((swift_name("url")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpClientPlugin")))
 @protocol CommonKtor_client_coreHttpClientPlugin
@@ -1266,7 +1516,7 @@ __attribute__((swift_name("Ktor_client_coreHttpClientPlugin")))
 - (void)installPlugin:(id)plugin scope:(CommonKtor_client_coreHttpClient *)scope __attribute__((swift_name("install(plugin:scope:)")));
 - (id)prepareBlock:(void (^)(id))block __attribute__((swift_name("prepare(block:)")));
 @property (readonly) CommonKtor_utilsAttributeKey<id> *key __attribute__((swift_name("key")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsAttributeKey")))
@@ -1276,19 +1526,19 @@ __attribute__((swift_name("Ktor_utilsAttributeKey")))
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_eventsEventDefinition")))
 @interface CommonKtor_eventsEventDefinition<T> : CommonBase
 - (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreDisposableHandle")))
 @protocol CommonKotlinx_coroutines_coreDisposableHandle
 @required
 - (void)dispose __attribute__((swift_name("dispose()")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsPipelinePhase")))
@@ -1296,23 +1546,23 @@ __attribute__((swift_name("Ktor_utilsPipelinePhase")))
 - (instancetype)initWithName:(NSString *)name __attribute__((swift_name("init(name:)"))) __attribute__((objc_designated_initializer));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinFunction")))
 @protocol CommonKotlinFunction
 @required
-@end;
+@end
 
 __attribute__((swift_name("KotlinSuspendFunction2")))
 @protocol CommonKotlinSuspendFunction2 <CommonKotlinFunction>
 @required
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)invokeP1:(id _Nullable)p1 p2:(id _Nullable)p2 completionHandler:(void (^)(id _Nullable_result, NSError * _Nullable))completionHandler __attribute__((swift_name("invoke(p1:p2:completionHandler:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpReceivePipeline.Phases")))
@@ -1324,13 +1574,13 @@ __attribute__((swift_name("Ktor_client_coreHttpReceivePipeline.Phases")))
 @property (readonly) CommonKtor_utilsPipelinePhase *After __attribute__((swift_name("After")));
 @property (readonly) CommonKtor_utilsPipelinePhase *Before __attribute__((swift_name("Before")));
 @property (readonly) CommonKtor_utilsPipelinePhase *State __attribute__((swift_name("State")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpHttpMessage")))
 @protocol CommonKtor_httpHttpMessage
 @required
 @property (readonly) id<CommonKtor_httpHeaders> headers __attribute__((swift_name("headers")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpResponse")))
 @interface CommonKtor_client_coreHttpResponse : CommonBase <CommonKtor_httpHttpMessage, CommonKotlinx_coroutines_coreCoroutineScope>
@@ -1343,7 +1593,7 @@ __attribute__((swift_name("Ktor_client_coreHttpResponse")))
 @property (readonly) CommonKtor_utilsGMTDate *responseTime __attribute__((swift_name("responseTime")));
 @property (readonly) CommonKtor_httpHttpStatusCode *status __attribute__((swift_name("status")));
 @property (readonly) CommonKtor_httpHttpProtocolVersion *version __attribute__((swift_name("version")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpRequestPipeline.Phases")))
@@ -1357,13 +1607,13 @@ __attribute__((swift_name("Ktor_client_coreHttpRequestPipeline.Phases")))
 @property (readonly) CommonKtor_utilsPipelinePhase *Send __attribute__((swift_name("Send")));
 @property (readonly) CommonKtor_utilsPipelinePhase *State __attribute__((swift_name("State")));
 @property (readonly) CommonKtor_utilsPipelinePhase *Transform __attribute__((swift_name("Transform")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpHttpMessageBuilder")))
 @protocol CommonKtor_httpHttpMessageBuilder
 @required
 @property (readonly) CommonKtor_httpHeadersBuilder *headers __attribute__((swift_name("headers")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpRequestBuilder")))
@@ -1385,7 +1635,7 @@ __attribute__((swift_name("Ktor_client_coreHttpRequestBuilder")))
 @property (readonly) CommonKtor_httpHeadersBuilder *headers __attribute__((swift_name("headers")));
 @property CommonKtor_httpHttpMethod *method __attribute__((swift_name("method")));
 @property (readonly) CommonKtor_httpURLBuilder *url __attribute__((swift_name("url")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpResponsePipeline.Phases")))
@@ -1399,53 +1649,56 @@ __attribute__((swift_name("Ktor_client_coreHttpResponsePipeline.Phases")))
 @property (readonly) CommonKtor_utilsPipelinePhase *Receive __attribute__((swift_name("Receive")));
 @property (readonly) CommonKtor_utilsPipelinePhase *State __attribute__((swift_name("State")));
 @property (readonly) CommonKtor_utilsPipelinePhase *Transform __attribute__((swift_name("Transform")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpResponseContainer")))
 @interface CommonKtor_client_coreHttpResponseContainer : CommonBase
 - (instancetype)initWithExpectedType:(CommonKtor_utilsTypeInfo *)expectedType response:(id)response __attribute__((swift_name("init(expectedType:response:)"))) __attribute__((objc_designated_initializer));
-- (CommonKtor_utilsTypeInfo *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (id)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_client_coreHttpResponseContainer *)doCopyExpectedType:(CommonKtor_utilsTypeInfo *)expectedType response:(id)response __attribute__((swift_name("doCopy(expectedType:response:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) CommonKtor_utilsTypeInfo *expectedType __attribute__((swift_name("expectedType")));
 @property (readonly) id response __attribute__((swift_name("response")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpClientCall")))
 @interface CommonKtor_client_coreHttpClientCall : CommonBase <CommonKotlinx_coroutines_coreCoroutineScope>
-- (instancetype)initWithClient:(CommonKtor_client_coreHttpClient *)client requestData:(CommonKtor_client_coreHttpRequestData *)requestData responseData:(CommonKtor_client_coreHttpResponseData *)responseData __attribute__((swift_name("init(client:requestData:responseData:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithClient:(CommonKtor_client_coreHttpClient *)client __attribute__((swift_name("init(client:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithClient:(CommonKtor_client_coreHttpClient *)client requestData:(CommonKtor_client_coreHttpRequestData *)requestData responseData:(CommonKtor_client_coreHttpResponseData *)responseData __attribute__((swift_name("init(client:requestData:responseData:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonKtor_client_coreHttpClientCallCompanion *companion __attribute__((swift_name("companion")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)bodyInfo:(CommonKtor_utilsTypeInfo *)info completionHandler:(void (^)(id _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("body(info:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)bodyNullableInfo:(CommonKtor_utilsTypeInfo *)info completionHandler:(void (^)(id _Nullable_result, NSError * _Nullable))completionHandler __attribute__((swift_name("bodyNullable(info:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
 */
 - (void)getResponseContentWithCompletionHandler:(void (^)(id<CommonKtor_ioByteReadChannel> _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("getResponseContent(completionHandler:)")));
 - (NSString *)description __attribute__((swift_name("description()")));
+
+/**
+ * @note This property has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 @property (readonly) BOOL allowDoubleReceive __attribute__((swift_name("allowDoubleReceive")));
 @property (readonly) id<CommonKtor_utilsAttributes> attributes __attribute__((swift_name("attributes")));
 @property (readonly) CommonKtor_client_coreHttpClient *client __attribute__((swift_name("client")));
 @property (readonly) id<CommonKotlinCoroutineContext> coroutineContext __attribute__((swift_name("coroutineContext")));
 @property id<CommonKtor_client_coreHttpRequest> request __attribute__((swift_name("request")));
 @property CommonKtor_client_coreHttpResponse *response __attribute__((swift_name("response")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpSendPipeline.Phases")))
@@ -1459,14 +1712,14 @@ __attribute__((swift_name("Ktor_client_coreHttpSendPipeline.Phases")))
 @property (readonly) CommonKtor_utilsPipelinePhase *Monitoring __attribute__((swift_name("Monitoring")));
 @property (readonly) CommonKtor_utilsPipelinePhase *Receive __attribute__((swift_name("Receive")));
 @property (readonly) CommonKtor_utilsPipelinePhase *State __attribute__((swift_name("State")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinIterator")))
 @protocol CommonKotlinIterator
 @required
 - (BOOL)hasNext __attribute__((swift_name("hasNext()")));
 - (id _Nullable)next __attribute__((swift_name("next()")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreCompositeEncoder")))
 @protocol CommonKotlinx_serialization_coreCompositeEncoder
@@ -1479,25 +1732,40 @@ __attribute__((swift_name("Kotlinx_serialization_coreCompositeEncoder")))
 - (id<CommonKotlinx_serialization_coreEncoder>)encodeInlineElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("encodeInlineElement(descriptor:index:)")));
 - (void)encodeIntElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index value:(int32_t)value __attribute__((swift_name("encodeIntElement(descriptor:index:value:)")));
 - (void)encodeLongElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index value:(int64_t)value __attribute__((swift_name("encodeLongElement(descriptor:index:value:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (void)encodeNullableSerializableElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index serializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeNullableSerializableElement(descriptor:index:serializer:value:)")));
 - (void)encodeSerializableElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index serializer:(id<CommonKotlinx_serialization_coreSerializationStrategy>)serializer value:(id _Nullable)value __attribute__((swift_name("encodeSerializableElement(descriptor:index:serializer:value:)")));
 - (void)encodeShortElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index value:(int16_t)value __attribute__((swift_name("encodeShortElement(descriptor:index:value:)")));
 - (void)encodeStringElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index value:(NSString *)value __attribute__((swift_name("encodeStringElement(descriptor:index:value:)")));
 - (void)endStructureDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor __attribute__((swift_name("endStructure(descriptor:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (BOOL)shouldEncodeElementDefaultDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("shouldEncodeElementDefault(descriptor:index:)")));
 @property (readonly) CommonKotlinx_serialization_coreSerializersModule *serializersModule __attribute__((swift_name("serializersModule")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinAnnotation")))
 @protocol CommonKotlinAnnotation
 @required
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 __attribute__((swift_name("Kotlinx_serialization_coreSerialKind")))
 @interface CommonKotlinx_serialization_coreSerialKind : CommonBase
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_serialization_coreCompositeDecoder")))
 @protocol CommonKotlinx_serialization_coreCompositeDecoder
@@ -1512,35 +1780,35 @@ __attribute__((swift_name("Kotlinx_serialization_coreCompositeDecoder")))
 - (id<CommonKotlinx_serialization_coreDecoder>)decodeInlineElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("decodeInlineElement(descriptor:index:)")));
 - (int32_t)decodeIntElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("decodeIntElement(descriptor:index:)")));
 - (int64_t)decodeLongElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("decodeLongElement(descriptor:index:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (id _Nullable)decodeNullableSerializableElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index deserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer previousValue:(id _Nullable)previousValue __attribute__((swift_name("decodeNullableSerializableElement(descriptor:index:deserializer:previousValue:)")));
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 - (BOOL)decodeSequentially __attribute__((swift_name("decodeSequentially()")));
 - (id _Nullable)decodeSerializableElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index deserializer:(id<CommonKotlinx_serialization_coreDeserializationStrategy>)deserializer previousValue:(id _Nullable)previousValue __attribute__((swift_name("decodeSerializableElement(descriptor:index:deserializer:previousValue:)")));
 - (int16_t)decodeShortElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("decodeShortElement(descriptor:index:)")));
 - (NSString *)decodeStringElementDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor index:(int32_t)index __attribute__((swift_name("decodeStringElement(descriptor:index:)")));
 - (void)endStructureDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor __attribute__((swift_name("endStructure(descriptor:)")));
 @property (readonly) CommonKotlinx_serialization_coreSerializersModule *serializersModule __attribute__((swift_name("serializersModule")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinNothing")))
 @interface CommonKotlinNothing : CommonBase
-@end;
+@end
 
 __attribute__((swift_name("Koin_coreScopeCallback")))
 @protocol CommonKoin_coreScopeCallback
 @required
 - (void)onScopeCloseScope:(CommonKoin_coreScope *)scope __attribute__((swift_name("onScopeClose(scope:)")));
-@end;
-
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("Koin_coreParametersHolder.Companion")))
-@interface CommonKoin_coreParametersHolderCompanion : CommonBase
-+ (instancetype)alloc __attribute__((unavailable));
-+ (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
-+ (instancetype)companion __attribute__((swift_name("init()")));
-@property (class, readonly, getter=shared) CommonKoin_coreParametersHolderCompanion *shared __attribute__((swift_name("shared")));
-@property (readonly) int32_t MAX_PARAMS __attribute__((swift_name("MAX_PARAMS")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinEnumCompanion")))
@@ -1549,7 +1817,14 @@ __attribute__((swift_name("KotlinEnumCompanion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKotlinEnumCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
+
+__attribute__((swift_name("Koin_coreKoinExtension")))
+@protocol CommonKoin_coreKoinExtension
+@required
+- (void)onClose __attribute__((swift_name("onClose()")));
+@property CommonKoin_coreKoin *koin __attribute__((swift_name("koin")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreScopeRegistry.Companion")))
@@ -1558,18 +1833,12 @@ __attribute__((swift_name("Koin_coreScopeRegistry.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKoin_coreScopeRegistryCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreBeanDefinition")))
 @interface CommonKoin_coreBeanDefinition<T> : CommonBase
 - (instancetype)initWithScopeQualifier:(id<CommonKoin_coreQualifier>)scopeQualifier primaryType:(id<CommonKotlinKClass>)primaryType qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(T _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition kind:(CommonKoin_coreKind *)kind secondaryTypes:(NSArray<id<CommonKotlinKClass>> *)secondaryTypes __attribute__((swift_name("init(scopeQualifier:primaryType:qualifier:definition:kind:secondaryTypes:)"))) __attribute__((objc_designated_initializer));
-- (id<CommonKoin_coreQualifier>)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (id<CommonKotlinKClass>)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (id<CommonKoin_coreQualifier> _Nullable)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
-- (T _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))component4 __attribute__((swift_name("component4()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonKoin_coreKind *)component5 __attribute__((swift_name("component5()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSArray<id<CommonKotlinKClass>> *)component6 __attribute__((swift_name("component6()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKoin_coreBeanDefinition<T> *)doCopyScopeQualifier:(id<CommonKoin_coreQualifier>)scopeQualifier primaryType:(id<CommonKotlinKClass>)primaryType qualifier:(id<CommonKoin_coreQualifier> _Nullable)qualifier definition:(T _Nullable (^)(CommonKoin_coreScope *, CommonKoin_coreParametersHolder *))definition kind:(CommonKoin_coreKind *)kind secondaryTypes:(NSArray<id<CommonKotlinKClass>> *)secondaryTypes __attribute__((swift_name("doCopy(scopeQualifier:primaryType:qualifier:definition:kind:secondaryTypes:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (BOOL)hasTypeClazz:(id<CommonKotlinKClass>)clazz __attribute__((swift_name("hasType(clazz:)")));
@@ -1583,7 +1852,7 @@ __attribute__((swift_name("Koin_coreBeanDefinition")))
 @property id<CommonKoin_coreQualifier> _Nullable qualifier __attribute__((swift_name("qualifier")));
 @property (readonly) id<CommonKoin_coreQualifier> scopeQualifier __attribute__((swift_name("scopeQualifier")));
 @property NSArray<id<CommonKotlinKClass>> *secondaryTypes __attribute__((swift_name("secondaryTypes")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreInstanceFactoryCompanion")))
@@ -1593,16 +1862,16 @@ __attribute__((swift_name("Koin_coreInstanceFactoryCompanion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKoin_coreInstanceFactoryCompanion *shared __attribute__((swift_name("shared")));
 @property (readonly) NSString *ERROR_SEPARATOR __attribute__((swift_name("ERROR_SEPARATOR")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreInstanceContext")))
 @interface CommonKoin_coreInstanceContext : CommonBase
-- (instancetype)initWithKoin:(CommonKoin_coreKoin *)koin scope:(CommonKoin_coreScope *)scope parameters:(CommonKoin_coreParametersHolder * _Nullable)parameters __attribute__((swift_name("init(koin:scope:parameters:)"))) __attribute__((objc_designated_initializer));
-@property (readonly) CommonKoin_coreKoin *koin __attribute__((swift_name("koin")));
+- (instancetype)initWithLogger:(CommonKoin_coreLogger *)logger scope:(CommonKoin_coreScope *)scope parameters:(CommonKoin_coreParametersHolder * _Nullable)parameters __attribute__((swift_name("init(logger:scope:parameters:)"))) __attribute__((objc_designated_initializer));
+@property (readonly) CommonKoin_coreLogger *logger __attribute__((swift_name("logger")));
 @property (readonly) CommonKoin_coreParametersHolder * _Nullable parameters __attribute__((swift_name("parameters")));
 @property (readonly) CommonKoin_coreScope *scope __attribute__((swift_name("scope")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpUrl")))
@@ -1627,20 +1896,19 @@ __attribute__((swift_name("Ktor_httpUrl")))
 @property (readonly) int32_t specifiedPort __attribute__((swift_name("specifiedPort")));
 @property (readonly) BOOL trailingQuery __attribute__((swift_name("trailingQuery")));
 @property (readonly) NSString * _Nullable user __attribute__((swift_name("user")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHttpMethod")))
 @interface CommonKtor_httpHttpMethod : CommonBase
 - (instancetype)initWithValue:(NSString *)value __attribute__((swift_name("init(value:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonKtor_httpHttpMethodCompanion *companion __attribute__((swift_name("companion")));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_httpHttpMethod *)doCopyValue:(NSString *)value __attribute__((swift_name("doCopy(value:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) NSString *value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_utilsStringValues")))
 @protocol CommonKtor_utilsStringValues
@@ -1654,12 +1922,12 @@ __attribute__((swift_name("Ktor_utilsStringValues")))
 - (BOOL)isEmpty_ __attribute__((swift_name("isEmpty()")));
 - (NSSet<NSString *> *)names __attribute__((swift_name("names()")));
 @property (readonly) BOOL caseInsensitiveName __attribute__((swift_name("caseInsensitiveName")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpHeaders")))
 @protocol CommonKtor_httpHeaders <CommonKtor_utilsStringValues>
 @required
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpOutgoingContent")))
 @interface CommonKtor_httpOutgoingContent : CommonBase
@@ -1670,7 +1938,7 @@ __attribute__((swift_name("Ktor_httpOutgoingContent")))
 @property (readonly) CommonKtor_httpContentType * _Nullable contentType __attribute__((swift_name("contentType")));
 @property (readonly) id<CommonKtor_httpHeaders> headers __attribute__((swift_name("headers")));
 @property (readonly) CommonKtor_httpHttpStatusCode * _Nullable status __attribute__((swift_name("status")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreJob")))
 @protocol CommonKotlinx_coroutines_coreJob <CommonKotlinCoroutineContextElement>
@@ -1678,12 +1946,12 @@ __attribute__((swift_name("Kotlinx_coroutines_coreJob")))
 - (id<CommonKotlinx_coroutines_coreChildHandle>)attachChildChild:(id<CommonKotlinx_coroutines_coreChildJob>)child __attribute__((swift_name("attachChild(child:)")));
 - (void)cancelCause:(CommonKotlinCancellationException * _Nullable)cause __attribute__((swift_name("cancel(cause:)")));
 - (CommonKotlinCancellationException *)getCancellationException __attribute__((swift_name("getCancellationException()")));
-- (id<CommonKotlinx_coroutines_coreDisposableHandle>)invokeOnCompletionOnCancelling:(BOOL)onCancelling invokeImmediately:(BOOL)invokeImmediately handler:(void (^)(CommonKotlinThrowable * _Nullable))handler __attribute__((swift_name("invokeOnCompletion(onCancelling:invokeImmediately:handler:)")));
 - (id<CommonKotlinx_coroutines_coreDisposableHandle>)invokeOnCompletionHandler:(void (^)(CommonKotlinThrowable * _Nullable))handler __attribute__((swift_name("invokeOnCompletion(handler:)")));
+- (id<CommonKotlinx_coroutines_coreDisposableHandle>)invokeOnCompletionOnCancelling:(BOOL)onCancelling invokeImmediately:(BOOL)invokeImmediately handler:(void (^)(CommonKotlinThrowable * _Nullable))handler __attribute__((swift_name("invokeOnCompletion(onCancelling:invokeImmediately:handler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)joinWithCompletionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("join(completionHandler:)")));
 - (id<CommonKotlinx_coroutines_coreJob>)plusOther_:(id<CommonKotlinx_coroutines_coreJob>)other __attribute__((swift_name("plus(other_:)"))) __attribute__((unavailable("Operator '+' on two Job objects is meaningless. Job is a coroutine context element and `+` is a set-sum operator for coroutine contexts. The job to the right of `+` just replaces the job the left of `+`.")));
@@ -1693,15 +1961,20 @@ __attribute__((swift_name("Kotlinx_coroutines_coreJob")))
 @property (readonly) BOOL isCancelled __attribute__((swift_name("isCancelled")));
 @property (readonly) BOOL isCompleted __attribute__((swift_name("isCompleted")));
 @property (readonly) id<CommonKotlinx_coroutines_coreSelectClause0> onJoin __attribute__((swift_name("onJoin")));
-@end;
+
+/**
+ * @note annotations
+ *   kotlinx.coroutines.ExperimentalCoroutinesApi
+*/
+@property (readonly) id<CommonKotlinx_coroutines_coreJob> _Nullable parent __attribute__((swift_name("parent")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHttpStatusCode")))
-@interface CommonKtor_httpHttpStatusCode : CommonBase
+@interface CommonKtor_httpHttpStatusCode : CommonBase <CommonKotlinComparable>
 - (instancetype)initWithValue:(int32_t)value description:(NSString *)description __attribute__((swift_name("init(value:description:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonKtor_httpHttpStatusCodeCompanion *companion __attribute__((swift_name("companion")));
-- (int32_t)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
+- (int32_t)compareToOther:(CommonKtor_httpHttpStatusCode *)other __attribute__((swift_name("compareTo(other:)")));
 - (CommonKtor_httpHttpStatusCode *)doCopyValue:(int32_t)value description:(NSString *)description __attribute__((swift_name("doCopy(value:description:)")));
 - (CommonKtor_httpHttpStatusCode *)descriptionValue:(NSString *)value __attribute__((swift_name("description(value:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
@@ -1709,22 +1982,13 @@ __attribute__((swift_name("Ktor_httpHttpStatusCode")))
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) NSString *description_ __attribute__((swift_name("description_")));
 @property (readonly) int32_t value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsGMTDate")))
 @interface CommonKtor_utilsGMTDate : CommonBase <CommonKotlinComparable>
 @property (class, readonly, getter=companion) CommonKtor_utilsGMTDateCompanion *companion __attribute__((swift_name("companion")));
 - (int32_t)compareToOther:(CommonKtor_utilsGMTDate *)other __attribute__((swift_name("compareTo(other:)")));
-- (int32_t)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonKtor_utilsWeekDay *)component4 __attribute__((swift_name("component4()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component5 __attribute__((swift_name("component5()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component6 __attribute__((swift_name("component6()"))) __attribute__((deprecated("use corresponding property instead")));
-- (CommonKtor_utilsMonth *)component7 __attribute__((swift_name("component7()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component8 __attribute__((swift_name("component8()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int64_t)component9 __attribute__((swift_name("component9()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_utilsGMTDate *)doCopySeconds:(int32_t)seconds minutes:(int32_t)minutes hours:(int32_t)hours dayOfWeek:(CommonKtor_utilsWeekDay *)dayOfWeek dayOfMonth:(int32_t)dayOfMonth dayOfYear:(int32_t)dayOfYear month:(CommonKtor_utilsMonth *)month year:(int32_t)year timestamp:(int64_t)timestamp __attribute__((swift_name("doCopy(seconds:minutes:hours:dayOfWeek:dayOfMonth:dayOfYear:month:year:timestamp:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -1738,16 +2002,13 @@ __attribute__((swift_name("Ktor_utilsGMTDate")))
 @property (readonly) int32_t seconds __attribute__((swift_name("seconds")));
 @property (readonly) int64_t timestamp __attribute__((swift_name("timestamp")));
 @property (readonly) int32_t year __attribute__((swift_name("year")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHttpProtocolVersion")))
 @interface CommonKtor_httpHttpProtocolVersion : CommonBase
 - (instancetype)initWithName:(NSString *)name major:(int32_t)major minor:(int32_t)minor __attribute__((swift_name("init(name:major:minor:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonKtor_httpHttpProtocolVersionCompanion *companion __attribute__((swift_name("companion")));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_httpHttpProtocolVersion *)doCopyName:(NSString *)name major:(int32_t)major minor:(int32_t)minor __attribute__((swift_name("doCopy(name:major:minor:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -1755,20 +2016,36 @@ __attribute__((swift_name("Ktor_httpHttpProtocolVersion")))
 @property (readonly) int32_t major __attribute__((swift_name("major")));
 @property (readonly) int32_t minor __attribute__((swift_name("minor")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.3")
+*/
 __attribute__((swift_name("KotlinContinuation")))
 @protocol CommonKotlinContinuation
 @required
 - (void)resumeWithResult:(id _Nullable)result __attribute__((swift_name("resumeWith(result:)")));
 @property (readonly) id<CommonKotlinCoroutineContext> context __attribute__((swift_name("context")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.3")
+ *   kotlin.ExperimentalStdlibApi
+*/
 __attribute__((swift_name("KotlinAbstractCoroutineContextKey")))
 @interface CommonKotlinAbstractCoroutineContextKey<B, E> : CommonBase <CommonKotlinCoroutineContextKey>
 - (instancetype)initWithBaseKey:(id<CommonKotlinCoroutineContextKey>)baseKey safeCast:(E _Nullable (^)(id<CommonKotlinCoroutineContextElement>))safeCast __attribute__((swift_name("init(baseKey:safeCast:)"))) __attribute__((objc_designated_initializer));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.ExperimentalStdlibApi
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Kotlinx_coroutines_coreCoroutineDispatcher.Key")))
 @interface CommonKotlinx_coroutines_coreCoroutineDispatcherKey : CommonKotlinAbstractCoroutineContextKey<id<CommonKotlinContinuationInterceptor>, CommonKotlinx_coroutines_coreCoroutineDispatcher *>
@@ -1777,24 +2054,29 @@ __attribute__((swift_name("Kotlinx_coroutines_coreCoroutineDispatcher.Key")))
 - (instancetype)initWithBaseKey:(id<CommonKotlinCoroutineContextKey>)baseKey safeCast:(id<CommonKotlinCoroutineContextElement> _Nullable (^)(id<CommonKotlinCoroutineContextElement>))safeCast __attribute__((swift_name("init(baseKey:safeCast:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 + (instancetype)key __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKotlinx_coroutines_coreCoroutineDispatcherKey *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreRunnable")))
 @protocol CommonKotlinx_coroutines_coreRunnable
 @required
 - (void)run __attribute__((swift_name("run()")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
 __attribute__((swift_name("Kotlinx_serialization_coreSerializersModuleCollector")))
 @protocol CommonKotlinx_serialization_coreSerializersModuleCollector
 @required
 - (void)contextualKClass:(id<CommonKotlinKClass>)kClass provider:(id<CommonKotlinx_serialization_coreKSerializer> (^)(NSArray<id<CommonKotlinx_serialization_coreKSerializer>> *))provider __attribute__((swift_name("contextual(kClass:provider:)")));
 - (void)contextualKClass:(id<CommonKotlinKClass>)kClass serializer:(id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("contextual(kClass:serializer:)")));
 - (void)polymorphicBaseClass:(id<CommonKotlinKClass>)baseClass actualClass:(id<CommonKotlinKClass>)actualClass actualSerializer:(id<CommonKotlinx_serialization_coreKSerializer>)actualSerializer __attribute__((swift_name("polymorphic(baseClass:actualClass:actualSerializer:)")));
-- (void)polymorphicDefaultBaseClass:(id<CommonKotlinKClass>)baseClass defaultDeserializerProvider:(id<CommonKotlinx_serialization_coreDeserializationStrategy> _Nullable (^)(NSString * _Nullable))defaultDeserializerProvider __attribute__((swift_name("polymorphicDefault(baseClass:defaultDeserializerProvider:)")));
+- (void)polymorphicDefaultBaseClass:(id<CommonKotlinKClass>)baseClass defaultDeserializerProvider:(id<CommonKotlinx_serialization_coreDeserializationStrategy> _Nullable (^)(NSString * _Nullable))defaultDeserializerProvider __attribute__((swift_name("polymorphicDefault(baseClass:defaultDeserializerProvider:)"))) __attribute__((deprecated("Deprecated in favor of function with more precise name: polymorphicDefaultDeserializer")));
 - (void)polymorphicDefaultDeserializerBaseClass:(id<CommonKotlinKClass>)baseClass defaultDeserializerProvider:(id<CommonKotlinx_serialization_coreDeserializationStrategy> _Nullable (^)(NSString * _Nullable))defaultDeserializerProvider __attribute__((swift_name("polymorphicDefaultDeserializer(baseClass:defaultDeserializerProvider:)")));
 - (void)polymorphicDefaultSerializerBaseClass:(id<CommonKotlinKClass>)baseClass defaultSerializerProvider:(id<CommonKotlinx_serialization_coreSerializationStrategy> _Nullable (^)(id))defaultSerializerProvider __attribute__((swift_name("polymorphicDefaultSerializer(baseClass:defaultSerializerProvider:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Kotlinx_serialization_jsonJsonElement.Companion")))
@@ -1804,150 +2086,161 @@ __attribute__((swift_name("Kotlinx_serialization_jsonJsonElement.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKotlinx_serialization_jsonJsonElementCompanion *shared __attribute__((swift_name("shared")));
 - (id<CommonKotlinx_serialization_coreKSerializer>)serializer __attribute__((swift_name("serializer()")));
-@end;
+@end
+
+
+/**
+ * @note annotations
+ *   kotlinx.serialization.ExperimentalSerializationApi
+*/
+__attribute__((swift_name("Kotlinx_serialization_jsonJsonNamingStrategy")))
+@protocol CommonKotlinx_serialization_jsonJsonNamingStrategy
+@required
+- (NSString *)serialNameForJsonDescriptor:(id<CommonKotlinx_serialization_coreSerialDescriptor>)descriptor elementIndex:(int32_t)elementIndex serialName:(NSString *)serialName __attribute__((swift_name("serialNameForJson(descriptor:elementIndex:serialName:)")));
+@end
 
 __attribute__((swift_name("Ktor_ioByteReadChannel")))
 @protocol CommonKtor_ioByteReadChannel
 @required
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)awaitContentWithCompletionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("awaitContent(completionHandler:)")));
 - (BOOL)cancelCause_:(CommonKotlinThrowable * _Nullable)cause __attribute__((swift_name("cancel(cause_:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)discardMax:(int64_t)max completionHandler:(void (^)(CommonLong * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("discard(max:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)peekToDestination:(CommonKtor_ioMemory *)destination destinationOffset:(int64_t)destinationOffset offset:(int64_t)offset min:(int64_t)min max:(int64_t)max completionHandler:(void (^)(CommonLong * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("peekTo(destination:destinationOffset:offset:min:max:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readAvailableDst:(CommonKtor_ioChunkBuffer *)dst completionHandler:(void (^)(CommonInt * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readAvailable(dst:completionHandler:)")));
-
-/**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
-*/
-- (void)readAvailableDst:(CommonKotlinByteArray *)dst offset:(int32_t)offset length:(int32_t)length completionHandler:(void (^)(CommonInt * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readAvailable(dst:offset:length:completionHandler:)")));
 - (int32_t)readAvailableMin:(int32_t)min block:(void (^)(CommonKtor_ioBuffer *))block __attribute__((swift_name("readAvailable(min:block:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
+*/
+- (void)readAvailableDst:(CommonKotlinByteArray *)dst offset:(int32_t)offset length:(int32_t)length completionHandler:(void (^)(CommonInt * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readAvailable(dst:offset:length:completionHandler:)")));
+
+/**
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readAvailableDst:(void *)dst offset:(int32_t)offset length:(int32_t)length completionHandler_:(void (^)(CommonInt * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readAvailable(dst:offset:length:completionHandler_:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readAvailableDst:(void *)dst offset:(int64_t)offset length:(int64_t)length completionHandler__:(void (^)(CommonInt * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readAvailable(dst:offset:length:completionHandler__:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readBooleanWithCompletionHandler:(void (^)(CommonBoolean * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readBoolean(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readByteWithCompletionHandler:(void (^)(CommonByte * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readByte(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readDoubleWithCompletionHandler:(void (^)(CommonDouble * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readDouble(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readFloatWithCompletionHandler:(void (^)(CommonFloat * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readFloat(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readFullyDst:(CommonKtor_ioChunkBuffer *)dst n:(int32_t)n completionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("readFully(dst:n:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readFullyDst:(CommonKotlinByteArray *)dst offset:(int32_t)offset length:(int32_t)length completionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("readFully(dst:offset:length:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readFullyDst:(void *)dst offset:(int32_t)offset length:(int32_t)length completionHandler_:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("readFully(dst:offset:length:completionHandler_:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readFullyDst:(void *)dst offset:(int64_t)offset length:(int64_t)length completionHandler__:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("readFully(dst:offset:length:completionHandler__:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readIntWithCompletionHandler:(void (^)(CommonInt * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readInt(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readLongWithCompletionHandler:(void (^)(CommonLong * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readLong(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readPacketSize:(int32_t)size completionHandler:(void (^)(CommonKtor_ioByteReadPacket * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readPacket(size:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readRemainingLimit:(int64_t)limit completionHandler:(void (^)(CommonKtor_ioByteReadPacket * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readRemaining(limit:completionHandler:)")));
 - (void)readSessionConsumer:(void (^)(id<CommonKtor_ioReadSession>))consumer __attribute__((swift_name("readSession(consumer:)"))) __attribute__((deprecated("Use read { } instead.")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readShortWithCompletionHandler:(void (^)(CommonShort * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readShort(completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readSuspendableSessionConsumer:(id<CommonKotlinSuspendFunction1>)consumer completionHandler:(void (^)(NSError * _Nullable))completionHandler __attribute__((swift_name("readSuspendableSession(consumer:completionHandler:)"))) __attribute__((deprecated("Use read { } instead.")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readUTF8LineLimit:(int32_t)limit completionHandler:(void (^)(NSString * _Nullable_result, NSError * _Nullable))completionHandler __attribute__((swift_name("readUTF8Line(limit:completionHandler:)")));
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)readUTF8LineToOut:(id<CommonKotlinAppendable>)out limit:(int32_t)limit completionHandler:(void (^)(CommonBoolean * _Nullable, NSError * _Nullable))completionHandler __attribute__((swift_name("readUTF8LineTo(out:limit:completionHandler:)")));
 @property (readonly) int32_t availableForRead __attribute__((swift_name("availableForRead")));
@@ -1955,7 +2248,7 @@ __attribute__((swift_name("Ktor_ioByteReadChannel")))
 @property (readonly) BOOL isClosedForRead __attribute__((swift_name("isClosedForRead")));
 @property (readonly) BOOL isClosedForWrite __attribute__((swift_name("isClosedForWrite")));
 @property (readonly) int64_t totalBytesRead __attribute__((swift_name("totalBytesRead")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_utilsStringValuesBuilder")))
 @protocol CommonKtor_utilsStringValuesBuilder
@@ -1979,7 +2272,7 @@ __attribute__((swift_name("Ktor_utilsStringValuesBuilder")))
 - (void)removeKeysWithNoEntries __attribute__((swift_name("removeKeysWithNoEntries()")));
 - (void)setName:(NSString *)name value:(NSString *)value __attribute__((swift_name("set(name:value:)")));
 @property (readonly) BOOL caseInsensitiveName __attribute__((swift_name("caseInsensitiveName")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_utilsStringValuesBuilderImpl")))
 @interface CommonKtor_utilsStringValuesBuilderImpl : CommonBase <CommonKtor_utilsStringValuesBuilder>
@@ -2002,11 +2295,23 @@ __attribute__((swift_name("Ktor_utilsStringValuesBuilderImpl")))
 - (BOOL)removeName:(NSString *)name value:(NSString *)value __attribute__((swift_name("remove(name:value:)")));
 - (void)removeKeysWithNoEntries __attribute__((swift_name("removeKeysWithNoEntries()")));
 - (void)setName:(NSString *)name value:(NSString *)value __attribute__((swift_name("set(name:value:)")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)validateNameName:(NSString *)name __attribute__((swift_name("validateName(name:)")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)validateValueValue:(NSString *)value __attribute__((swift_name("validateValue(value:)")));
 @property (readonly) BOOL caseInsensitiveName __attribute__((swift_name("caseInsensitiveName")));
+
+/**
+ * @note This property has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 @property (readonly) CommonMutableDictionary<NSString *, NSMutableArray<NSString *> *> *values __attribute__((swift_name("values")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHeadersBuilder")))
@@ -2014,9 +2319,17 @@ __attribute__((swift_name("Ktor_httpHeadersBuilder")))
 - (instancetype)initWithSize:(int32_t)size __attribute__((swift_name("init(size:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithCaseInsensitiveName:(BOOL)caseInsensitiveName size:(int32_t)size __attribute__((swift_name("init(caseInsensitiveName:size:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 - (id<CommonKtor_httpHeaders>)build __attribute__((swift_name("build()")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)validateNameName:(NSString *)name __attribute__((swift_name("validateName(name:)")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)validateValueValue:(NSString *)value __attribute__((swift_name("validateValue(value:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpRequestBuilder.Companion")))
@@ -2025,7 +2338,7 @@ __attribute__((swift_name("Ktor_client_coreHttpRequestBuilder.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_client_coreHttpRequestBuilderCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpURLBuilder")))
@@ -2034,6 +2347,7 @@ __attribute__((swift_name("Ktor_httpURLBuilder")))
 @property (class, readonly, getter=companion) CommonKtor_httpURLBuilderCompanion *companion __attribute__((swift_name("companion")));
 - (CommonKtor_httpUrl *)build __attribute__((swift_name("build()")));
 - (NSString *)buildString __attribute__((swift_name("buildString()")));
+- (NSString *)description __attribute__((swift_name("description()")));
 @property NSString *encodedFragment __attribute__((swift_name("encodedFragment")));
 @property id<CommonKtor_httpParametersBuilder> encodedParameters __attribute__((swift_name("encodedParameters")));
 @property NSString * _Nullable encodedPassword __attribute__((swift_name("encodedPassword")));
@@ -2048,15 +2362,12 @@ __attribute__((swift_name("Ktor_httpURLBuilder")))
 @property CommonKtor_httpURLProtocol *protocol __attribute__((swift_name("protocol")));
 @property BOOL trailingQuery __attribute__((swift_name("trailingQuery")));
 @property NSString * _Nullable user __attribute__((swift_name("user")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsTypeInfo")))
 @interface CommonKtor_utilsTypeInfo : CommonBase
 - (instancetype)initWithType:(id<CommonKotlinKClass>)type reifiedType:(id<CommonKotlinKType>)reifiedType kotlinType:(id<CommonKotlinKType> _Nullable)kotlinType __attribute__((swift_name("init(type:reifiedType:kotlinType:)"))) __attribute__((objc_designated_initializer));
-- (id<CommonKotlinKClass>)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (id<CommonKotlinKType>)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (id<CommonKotlinKType> _Nullable)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_utilsTypeInfo *)doCopyType:(id<CommonKotlinKClass>)type reifiedType:(id<CommonKotlinKType>)reifiedType kotlinType:(id<CommonKotlinKType> _Nullable)kotlinType __attribute__((swift_name("doCopy(type:reifiedType:kotlinType:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -2064,7 +2375,7 @@ __attribute__((swift_name("Ktor_utilsTypeInfo")))
 @property (readonly) id<CommonKotlinKType> _Nullable kotlinType __attribute__((swift_name("kotlinType")));
 @property (readonly) id<CommonKotlinKType> reifiedType __attribute__((swift_name("reifiedType")));
 @property (readonly) id<CommonKotlinKClass> type __attribute__((swift_name("type")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_client_coreHttpClientCall.Companion")))
@@ -2074,7 +2385,7 @@ __attribute__((swift_name("Ktor_client_coreHttpClientCall.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_client_coreHttpClientCallCompanion *shared __attribute__((swift_name("shared")));
 @property (readonly) CommonKtor_utilsAttributeKey<id> *CustomResponse __attribute__((swift_name("CustomResponse"))) __attribute__((unavailable("This is going to be removed. Please file a ticket with clarification why and what for do you need it.")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_client_coreHttpRequest")))
 @protocol CommonKtor_client_coreHttpRequest <CommonKtor_httpHttpMessage, CommonKotlinx_coroutines_coreCoroutineScope>
@@ -2084,7 +2395,7 @@ __attribute__((swift_name("Ktor_client_coreHttpRequest")))
 @property (readonly) CommonKtor_httpOutgoingContent *content __attribute__((swift_name("content")));
 @property (readonly) CommonKtor_httpHttpMethod *method __attribute__((swift_name("method")));
 @property (readonly) CommonKtor_httpUrl *url __attribute__((swift_name("url")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreKind")))
@@ -2096,19 +2407,18 @@ __attribute__((swift_name("Koin_coreKind")))
 @property (class, readonly) CommonKoin_coreKind *factory __attribute__((swift_name("factory")));
 @property (class, readonly) CommonKoin_coreKind *scoped __attribute__((swift_name("scoped")));
 + (CommonKotlinArray<CommonKoin_coreKind *> *)values __attribute__((swift_name("values()")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Koin_coreCallbacks")))
 @interface CommonKoin_coreCallbacks<T> : CommonBase
 - (instancetype)initWithOnClose:(void (^ _Nullable)(T _Nullable))onClose __attribute__((swift_name("init(onClose:)"))) __attribute__((objc_designated_initializer));
-- (void (^ _Nullable)(T _Nullable))component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKoin_coreCallbacks<T> *)doCopyOnClose:(void (^ _Nullable)(T _Nullable))onClose __attribute__((swift_name("doCopy(onClose:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) void (^ _Nullable onClose)(T _Nullable) __attribute__((swift_name("onClose")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpUrl.Companion")))
@@ -2117,27 +2427,25 @@ __attribute__((swift_name("Ktor_httpUrl.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_httpUrlCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpParameters")))
 @protocol CommonKtor_httpParameters <CommonKtor_utilsStringValues>
 @required
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpURLProtocol")))
 @interface CommonKtor_httpURLProtocol : CommonBase
 - (instancetype)initWithName:(NSString *)name defaultPort:(int32_t)defaultPort __attribute__((swift_name("init(name:defaultPort:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonKtor_httpURLProtocolCompanion *companion __attribute__((swift_name("companion")));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (int32_t)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_httpURLProtocol *)doCopyName:(NSString *)name defaultPort:(int32_t)defaultPort __attribute__((swift_name("doCopy(name:defaultPort:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) int32_t defaultPort __attribute__((swift_name("defaultPort")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHttpMethod.Companion")))
@@ -2155,14 +2463,14 @@ __attribute__((swift_name("Ktor_httpHttpMethod.Companion")))
 @property (readonly) CommonKtor_httpHttpMethod *Patch __attribute__((swift_name("Patch")));
 @property (readonly) CommonKtor_httpHttpMethod *Post __attribute__((swift_name("Post")));
 @property (readonly) CommonKtor_httpHttpMethod *Put __attribute__((swift_name("Put")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinMapEntry")))
 @protocol CommonKotlinMapEntry
 @required
 @property (readonly) id _Nullable key __attribute__((swift_name("key")));
 @property (readonly) id _Nullable value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpHeaderValueWithParameters")))
 @interface CommonKtor_httpHeaderValueWithParameters : CommonBase
@@ -2170,9 +2478,13 @@ __attribute__((swift_name("Ktor_httpHeaderValueWithParameters")))
 @property (class, readonly, getter=companion) CommonKtor_httpHeaderValueWithParametersCompanion *companion __attribute__((swift_name("companion")));
 - (NSString * _Nullable)parameterName:(NSString *)name __attribute__((swift_name("parameter(name:)")));
 - (NSString *)description __attribute__((swift_name("description()")));
+
+/**
+ * @note This property has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 @property (readonly) NSString *content __attribute__((swift_name("content")));
 @property (readonly) NSArray<CommonKtor_httpHeaderValueParam *> *parameters __attribute__((swift_name("parameters")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpContentType")))
@@ -2188,32 +2500,40 @@ __attribute__((swift_name("Ktor_httpContentType")))
 - (CommonKtor_httpContentType *)withoutParameters __attribute__((swift_name("withoutParameters()")));
 @property (readonly) NSString *contentSubtype __attribute__((swift_name("contentSubtype")));
 @property (readonly) NSString *contentType __attribute__((swift_name("contentType")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreChildHandle")))
 @protocol CommonKotlinx_coroutines_coreChildHandle <CommonKotlinx_coroutines_coreDisposableHandle>
 @required
 - (BOOL)childCancelledCause:(CommonKotlinThrowable *)cause __attribute__((swift_name("childCancelled(cause:)")));
 @property (readonly) id<CommonKotlinx_coroutines_coreJob> _Nullable parent __attribute__((swift_name("parent")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreChildJob")))
 @protocol CommonKotlinx_coroutines_coreChildJob <CommonKotlinx_coroutines_coreJob>
 @required
 - (void)parentCancelledParentJob:(id<CommonKotlinx_coroutines_coreParentJob>)parentJob __attribute__((swift_name("parentCancelled(parentJob:)")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinSequence")))
 @protocol CommonKotlinSequence
 @required
 - (id<CommonKotlinIterator>)iterator __attribute__((swift_name("iterator()")));
-@end;
+@end
+
+__attribute__((swift_name("Kotlinx_coroutines_coreSelectClause")))
+@protocol CommonKotlinx_coroutines_coreSelectClause
+@required
+@property (readonly) id clauseObject __attribute__((swift_name("clauseObject")));
+@property (readonly) CommonKotlinUnit *(^(^ _Nullable onCancellationConstructor)(id<CommonKotlinx_coroutines_coreSelectInstance>, id _Nullable, id _Nullable))(CommonKotlinThrowable *) __attribute__((swift_name("onCancellationConstructor")));
+@property (readonly) id _Nullable (^processResFunc)(id, id _Nullable, id _Nullable) __attribute__((swift_name("processResFunc")));
+@property (readonly) void (^regFunc)(id, id<CommonKotlinx_coroutines_coreSelectInstance>, id _Nullable) __attribute__((swift_name("regFunc")));
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreSelectClause0")))
-@protocol CommonKotlinx_coroutines_coreSelectClause0
+@protocol CommonKotlinx_coroutines_coreSelectClause0 <CommonKotlinx_coroutines_coreSelectClause>
 @required
-- (void)registerSelectClause0Select:(id<CommonKotlinx_coroutines_coreSelectInstance>)select block:(id<CommonKotlinSuspendFunction0>)block __attribute__((swift_name("registerSelectClause0(select:block:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHttpStatusCode.Companion")))
@@ -2267,6 +2587,7 @@ __attribute__((swift_name("Ktor_httpHttpStatusCode.Companion")))
 @property (readonly) CommonKtor_httpHttpStatusCode *SwitchProxy __attribute__((swift_name("SwitchProxy")));
 @property (readonly) CommonKtor_httpHttpStatusCode *SwitchingProtocols __attribute__((swift_name("SwitchingProtocols")));
 @property (readonly) CommonKtor_httpHttpStatusCode *TemporaryRedirect __attribute__((swift_name("TemporaryRedirect")));
+@property (readonly) CommonKtor_httpHttpStatusCode *TooEarly __attribute__((swift_name("TooEarly")));
 @property (readonly) CommonKtor_httpHttpStatusCode *TooManyRequests __attribute__((swift_name("TooManyRequests")));
 @property (readonly) CommonKtor_httpHttpStatusCode *Unauthorized __attribute__((swift_name("Unauthorized")));
 @property (readonly) CommonKtor_httpHttpStatusCode *UnprocessableEntity __attribute__((swift_name("UnprocessableEntity")));
@@ -2276,7 +2597,7 @@ __attribute__((swift_name("Ktor_httpHttpStatusCode.Companion")))
 @property (readonly) CommonKtor_httpHttpStatusCode *VariantAlsoNegotiates __attribute__((swift_name("VariantAlsoNegotiates")));
 @property (readonly) CommonKtor_httpHttpStatusCode *VersionNotSupported __attribute__((swift_name("VersionNotSupported")));
 @property (readonly) NSArray<CommonKtor_httpHttpStatusCode *> *allStatusCodes __attribute__((swift_name("allStatusCodes")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsGMTDate.Companion")))
@@ -2286,7 +2607,7 @@ __attribute__((swift_name("Ktor_utilsGMTDate.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_utilsGMTDateCompanion *shared __attribute__((swift_name("shared")));
 @property (readonly) CommonKtor_utilsGMTDate *START __attribute__((swift_name("START")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsWeekDay")))
@@ -2304,7 +2625,7 @@ __attribute__((swift_name("Ktor_utilsWeekDay")))
 @property (class, readonly) CommonKtor_utilsWeekDay *sunday __attribute__((swift_name("sunday")));
 + (CommonKotlinArray<CommonKtor_utilsWeekDay *> *)values __attribute__((swift_name("values()")));
 @property (readonly) NSString *value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsMonth")))
@@ -2327,7 +2648,7 @@ __attribute__((swift_name("Ktor_utilsMonth")))
 @property (class, readonly) CommonKtor_utilsMonth *december __attribute__((swift_name("december")));
 + (CommonKotlinArray<CommonKtor_utilsMonth *> *)values __attribute__((swift_name("values()")));
 @property (readonly) NSString *value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHttpProtocolVersion.Companion")))
@@ -2343,7 +2664,7 @@ __attribute__((swift_name("Ktor_httpHttpProtocolVersion.Companion")))
 @property (readonly) CommonKtor_httpHttpProtocolVersion *HTTP_2_0 __attribute__((swift_name("HTTP_2_0")));
 @property (readonly) CommonKtor_httpHttpProtocolVersion *QUIC __attribute__((swift_name("QUIC")));
 @property (readonly) CommonKtor_httpHttpProtocolVersion *SPDY_3 __attribute__((swift_name("SPDY_3")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioMemory")))
@@ -2361,15 +2682,19 @@ __attribute__((swift_name("Ktor_ioMemory")))
 @property (readonly) void *pointer __attribute__((swift_name("pointer")));
 @property (readonly) int64_t size __attribute__((swift_name("size")));
 @property (readonly) int32_t size32 __attribute__((swift_name("size32")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_ioBuffer")))
 @interface CommonKtor_ioBuffer : CommonBase
-- (instancetype)initWithMemory:(CommonKtor_ioMemory *)memory __attribute__((swift_name("init(memory:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithMemory:(CommonKtor_ioMemory *)memory __attribute__((swift_name("init(memory:)"))) __attribute__((objc_designated_initializer)) __attribute__((deprecated("\n    We're migrating to the new kotlinx-io library.\n    This declaration is deprecated and will be removed in Ktor 4.0.0\n    If you have any problems with migration, please contact us in \n    https://youtrack.jetbrains.com/issue/KTOR-6030/Migrate-to-new-kotlinx.io-library\n    ")));
 @property (class, readonly, getter=companion) CommonKtor_ioBufferCompanion *companion __attribute__((swift_name("companion")));
 - (void)commitWrittenCount:(int32_t)count __attribute__((swift_name("commitWritten(count:)")));
 - (void)discardExactCount:(int32_t)count __attribute__((swift_name("discardExact(count:)")));
 - (CommonKtor_ioBuffer *)duplicate __attribute__((swift_name("duplicate()")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)duplicateToCopy:(CommonKtor_ioBuffer *)copy __attribute__((swift_name("duplicateTo(copy:)")));
 - (int8_t)readByte __attribute__((swift_name("readByte()")));
 - (void)reserveEndGapEndGap:(int32_t)endGap __attribute__((swift_name("reserveEndGap(endGap:)")));
@@ -2392,11 +2717,11 @@ __attribute__((swift_name("Ktor_ioBuffer")))
 @property (readonly) int32_t startGap __attribute__((swift_name("startGap")));
 @property (readonly) int32_t writePosition __attribute__((swift_name("writePosition")));
 @property (readonly) int32_t writeRemaining __attribute__((swift_name("writeRemaining")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_ioChunkBuffer")))
 @interface CommonKtor_ioChunkBuffer : CommonKtor_ioBuffer
-- (instancetype)initWithMemory:(CommonKtor_ioMemory *)memory origin:(CommonKtor_ioChunkBuffer * _Nullable)origin parentPool:(id<CommonKtor_ioObjectPool> _Nullable)parentPool __attribute__((swift_name("init(memory:origin:parentPool:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithMemory:(CommonKtor_ioMemory *)memory origin:(CommonKtor_ioChunkBuffer * _Nullable)origin parentPool:(id<CommonKtor_ioObjectPool> _Nullable)parentPool __attribute__((swift_name("init(memory:origin:parentPool:)"))) __attribute__((objc_designated_initializer)) __attribute__((deprecated("\n    We're migrating to the new kotlinx-io library.\n    This declaration is deprecated and will be removed in Ktor 4.0.0\n    If you have any problems with migration, please contact us in \n    https://youtrack.jetbrains.com/issue/KTOR-6030/Migrate-to-new-kotlinx.io-library\n    ")));
 - (instancetype)initWithMemory:(CommonKtor_ioMemory *)memory __attribute__((swift_name("init(memory:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly, getter=companion) CommonKtor_ioChunkBufferCompanion *companion __attribute__((swift_name("companion")));
 - (CommonKtor_ioChunkBuffer * _Nullable)cleanNext __attribute__((swift_name("cleanNext()")));
@@ -2406,7 +2731,7 @@ __attribute__((swift_name("Ktor_ioChunkBuffer")))
 @property (getter=next_) CommonKtor_ioChunkBuffer * _Nullable next __attribute__((swift_name("next")));
 @property (readonly) CommonKtor_ioChunkBuffer * _Nullable origin __attribute__((swift_name("origin")));
 @property (readonly) int32_t referenceCount __attribute__((swift_name("referenceCount")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinByteArray")))
@@ -2419,24 +2744,40 @@ __attribute__((swift_name("KotlinByteArray")))
 - (CommonKotlinByteIterator *)iterator __attribute__((swift_name("iterator()")));
 - (void)setIndex:(int32_t)index value:(int8_t)value __attribute__((swift_name("set(index:value:)")));
 @property (readonly) int32_t size __attribute__((swift_name("size")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_ioInput")))
 @interface CommonKtor_ioInput : CommonBase <CommonKtor_ioCloseable>
-- (instancetype)initWithHead:(CommonKtor_ioChunkBuffer *)head remaining:(int64_t)remaining pool:(id<CommonKtor_ioObjectPool>)pool __attribute__((swift_name("init(head:remaining:pool:)"))) __attribute__((objc_designated_initializer));
+- (instancetype)initWithHead:(CommonKtor_ioChunkBuffer *)head remaining:(int64_t)remaining pool:(id<CommonKtor_ioObjectPool>)pool __attribute__((swift_name("init(head:remaining:pool:)"))) __attribute__((objc_designated_initializer)) __attribute__((deprecated("\n    We're migrating to the new kotlinx-io library.\n    This declaration is deprecated and will be removed in Ktor 4.0.0\n    If you have any problems with migration, please contact us in \n    https://youtrack.jetbrains.com/issue/KTOR-6030/Migrate-to-new-kotlinx.io-library\n    ")));
 @property (class, readonly, getter=companion) CommonKtor_ioInputCompanion *companion __attribute__((swift_name("companion")));
 - (BOOL)canRead __attribute__((swift_name("canRead()")));
 - (void)close __attribute__((swift_name("close()")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)closeSource __attribute__((swift_name("closeSource()")));
 - (int32_t)discardN:(int32_t)n __attribute__((swift_name("discard(n:)")));
 - (int64_t)discardN_:(int64_t)n __attribute__((swift_name("discard(n_:)")));
 - (void)discardExactN:(int32_t)n __attribute__((swift_name("discardExact(n:)")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (CommonKtor_ioChunkBuffer * _Nullable)fill __attribute__((swift_name("fill()")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (int32_t)fillDestination:(CommonKtor_ioMemory *)destination offset:(int32_t)offset length:(int32_t)length __attribute__((swift_name("fill(destination:offset:length:)")));
 - (BOOL)hasBytesN:(int32_t)n __attribute__((swift_name("hasBytes(n:)")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)markNoMoreChunksAvailable __attribute__((swift_name("markNoMoreChunksAvailable()")));
-- (int64_t)peekToDestination:(CommonKtor_ioMemory *)destination destinationOffset:(int64_t)destinationOffset offset:(int64_t)offset min:(int64_t)min max:(int64_t)max __attribute__((swift_name("peekTo(destination:destinationOffset:offset:min:max:)")));
 - (int32_t)peekToBuffer:(CommonKtor_ioChunkBuffer *)buffer __attribute__((swift_name("peekTo(buffer:)")));
+- (int64_t)peekToDestination:(CommonKtor_ioMemory *)destination destinationOffset:(int64_t)destinationOffset offset:(int64_t)offset min:(int64_t)min max:(int64_t)max __attribute__((swift_name("peekTo(destination:destinationOffset:offset:min:max:)")));
 - (int8_t)readByte __attribute__((swift_name("readByte()")));
 - (NSString *)readTextMin:(int32_t)min max:(int32_t)max __attribute__((swift_name("readText(min:max:)")));
 - (int32_t)readTextOut:(id<CommonKotlinAppendable>)out min:(int32_t)min max:(int32_t)max __attribute__((swift_name("readText(out:min:max:)")));
@@ -2447,7 +2788,7 @@ __attribute__((swift_name("Ktor_ioInput")))
 @property (readonly) BOOL endOfInput __attribute__((swift_name("endOfInput")));
 @property (readonly) id<CommonKtor_ioObjectPool> pool __attribute__((swift_name("pool")));
 @property (readonly) int64_t remaining __attribute__((swift_name("remaining")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioByteReadPacket")))
@@ -2455,12 +2796,24 @@ __attribute__((swift_name("Ktor_ioByteReadPacket")))
 - (instancetype)initWithHead:(CommonKtor_ioChunkBuffer *)head pool:(id<CommonKtor_ioObjectPool>)pool __attribute__((swift_name("init(head:pool:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithHead:(CommonKtor_ioChunkBuffer *)head remaining:(int64_t)remaining pool:(id<CommonKtor_ioObjectPool>)pool __attribute__((swift_name("init(head:remaining:pool:)"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
 @property (class, readonly, getter=companion) CommonKtor_ioByteReadPacketCompanion *companion __attribute__((swift_name("companion")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (void)closeSource __attribute__((swift_name("closeSource()")));
 - (CommonKtor_ioByteReadPacket *)doCopy __attribute__((swift_name("doCopy()")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (CommonKtor_ioChunkBuffer * _Nullable)fill __attribute__((swift_name("fill()")));
+
+/**
+ * @note This method has protected visibility in Kotlin source and is intended only for use by subclasses.
+*/
 - (int32_t)fillDestination:(CommonKtor_ioMemory *)destination offset:(int32_t)offset length:(int32_t)length __attribute__((swift_name("fill(destination:offset:length:)")));
 - (NSString *)description __attribute__((swift_name("description()")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_ioReadSession")))
 @protocol CommonKtor_ioReadSession
@@ -2468,18 +2821,18 @@ __attribute__((swift_name("Ktor_ioReadSession")))
 - (int32_t)discardN:(int32_t)n __attribute__((swift_name("discard(n:)")));
 - (CommonKtor_ioChunkBuffer * _Nullable)requestAtLeast:(int32_t)atLeast __attribute__((swift_name("request(atLeast:)")));
 @property (readonly) int32_t availableForRead __attribute__((swift_name("availableForRead")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinSuspendFunction1")))
 @protocol CommonKotlinSuspendFunction1 <CommonKotlinFunction>
 @required
 
 /**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
+ * @note This method converts instances of CancellationException to errors.
+ * Other uncaught Kotlin exceptions are fatal.
 */
 - (void)invokeP1:(id _Nullable)p1 completionHandler:(void (^)(id _Nullable_result, NSError * _Nullable))completionHandler __attribute__((swift_name("invoke(p1:completionHandler:)")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinAppendable")))
 @protocol CommonKotlinAppendable
@@ -2487,7 +2840,7 @@ __attribute__((swift_name("KotlinAppendable")))
 - (id<CommonKotlinAppendable>)appendValue:(unichar)value __attribute__((swift_name("append(value:)")));
 - (id<CommonKotlinAppendable>)appendValue_:(id _Nullable)value __attribute__((swift_name("append(value_:)")));
 - (id<CommonKotlinAppendable>)appendValue:(id _Nullable)value startIndex:(int32_t)startIndex endIndex:(int32_t)endIndex __attribute__((swift_name("append(value:startIndex:endIndex:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpURLBuilder.Companion")))
@@ -2496,20 +2849,30 @@ __attribute__((swift_name("Ktor_httpURLBuilder.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_httpURLBuilderCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_httpParametersBuilder")))
 @protocol CommonKtor_httpParametersBuilder <CommonKtor_utilsStringValuesBuilder>
 @required
-@end;
+@end
 
 __attribute__((swift_name("KotlinKType")))
 @protocol CommonKotlinKType
 @required
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.1")
+*/
 @property (readonly) NSArray<CommonKotlinKTypeProjection *> *arguments __attribute__((swift_name("arguments")));
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.1")
+*/
 @property (readonly) id<CommonKotlinKClassifier> _Nullable classifier __attribute__((swift_name("classifier")));
 @property (readonly) BOOL isMarkedNullable __attribute__((swift_name("isMarkedNullable")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpURLProtocol.Companion")))
@@ -2525,16 +2888,13 @@ __attribute__((swift_name("Ktor_httpURLProtocol.Companion")))
 @property (readonly) CommonKtor_httpURLProtocol *WS __attribute__((swift_name("WS")));
 @property (readonly) CommonKtor_httpURLProtocol *WSS __attribute__((swift_name("WSS")));
 @property (readonly) NSDictionary<NSString *, CommonKtor_httpURLProtocol *> *byName __attribute__((swift_name("byName")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHeaderValueParam")))
 @interface CommonKtor_httpHeaderValueParam : CommonBase
 - (instancetype)initWithName:(NSString *)name value:(NSString *)value __attribute__((swift_name("init(name:value:)"))) __attribute__((objc_designated_initializer));
 - (instancetype)initWithName:(NSString *)name value:(NSString *)value escapeValue:(BOOL)escapeValue __attribute__((swift_name("init(name:value:escapeValue:)"))) __attribute__((objc_designated_initializer));
-- (NSString *)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (NSString *)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
-- (BOOL)component3 __attribute__((swift_name("component3()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKtor_httpHeaderValueParam *)doCopyName:(NSString *)name value:(NSString *)value escapeValue:(BOOL)escapeValue __attribute__((swift_name("doCopy(name:value:escapeValue:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
@@ -2542,7 +2902,7 @@ __attribute__((swift_name("Ktor_httpHeaderValueParam")))
 @property (readonly) BOOL escapeValue __attribute__((swift_name("escapeValue")));
 @property (readonly) NSString *name __attribute__((swift_name("name")));
 @property (readonly) NSString *value __attribute__((swift_name("value")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpHeaderValueWithParameters.Companion")))
@@ -2552,7 +2912,7 @@ __attribute__((swift_name("Ktor_httpHeaderValueWithParameters.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_httpHeaderValueWithParametersCompanion *shared __attribute__((swift_name("shared")));
 - (id _Nullable)parseValue:(NSString *)value init:(id _Nullable (^)(NSString *, NSArray<CommonKtor_httpHeaderValueParam *> *))init __attribute__((swift_name("parse(value:init:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_httpContentType.Companion")))
@@ -2563,36 +2923,22 @@ __attribute__((swift_name("Ktor_httpContentType.Companion")))
 @property (class, readonly, getter=shared) CommonKtor_httpContentTypeCompanion *shared __attribute__((swift_name("shared")));
 - (CommonKtor_httpContentType *)parseValue:(NSString *)value __attribute__((swift_name("parse(value:)")));
 @property (readonly) CommonKtor_httpContentType *Any __attribute__((swift_name("Any")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreParentJob")))
 @protocol CommonKotlinx_coroutines_coreParentJob <CommonKotlinx_coroutines_coreJob>
 @required
 - (CommonKotlinCancellationException *)getChildJobCancellationCause __attribute__((swift_name("getChildJobCancellationCause()")));
-@end;
+@end
 
 __attribute__((swift_name("Kotlinx_coroutines_coreSelectInstance")))
 @protocol CommonKotlinx_coroutines_coreSelectInstance
 @required
-- (void)disposeOnSelectHandle:(id<CommonKotlinx_coroutines_coreDisposableHandle>)handle __attribute__((swift_name("disposeOnSelect(handle:)")));
-- (id _Nullable)performAtomicTrySelectDesc:(CommonKotlinx_coroutines_coreAtomicDesc *)desc __attribute__((swift_name("performAtomicTrySelect(desc:)")));
-- (void)resumeSelectWithExceptionException:(CommonKotlinThrowable *)exception __attribute__((swift_name("resumeSelectWithException(exception:)")));
-- (BOOL)trySelect __attribute__((swift_name("trySelect()")));
-- (id _Nullable)trySelectOtherOtherOp:(CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp * _Nullable)otherOp __attribute__((swift_name("trySelectOther(otherOp:)")));
-@property (readonly) id<CommonKotlinContinuation> completion __attribute__((swift_name("completion")));
-@property (readonly) BOOL isSelected __attribute__((swift_name("isSelected")));
-@end;
-
-__attribute__((swift_name("KotlinSuspendFunction0")))
-@protocol CommonKotlinSuspendFunction0 <CommonKotlinFunction>
-@required
-
-/**
- @note This method converts instances of CancellationException to errors.
- Other uncaught Kotlin exceptions are fatal.
-*/
-- (void)invokeWithCompletionHandler:(void (^)(id _Nullable_result, NSError * _Nullable))completionHandler __attribute__((swift_name("invoke(completionHandler:)")));
-@end;
+- (void)disposeOnCompletionDisposableHandle:(id<CommonKotlinx_coroutines_coreDisposableHandle>)disposableHandle __attribute__((swift_name("disposeOnCompletion(disposableHandle:)")));
+- (void)selectInRegistrationPhaseInternalResult:(id _Nullable)internalResult __attribute__((swift_name("selectInRegistrationPhase(internalResult:)")));
+- (BOOL)trySelectClauseObject:(id)clauseObject result:(id _Nullable)result __attribute__((swift_name("trySelect(clauseObject:result:)")));
+@property (readonly) id<CommonKotlinCoroutineContext> context __attribute__((swift_name("context")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsWeekDay.Companion")))
@@ -2603,7 +2949,7 @@ __attribute__((swift_name("Ktor_utilsWeekDay.Companion")))
 @property (class, readonly, getter=shared) CommonKtor_utilsWeekDayCompanion *shared __attribute__((swift_name("shared")));
 - (CommonKtor_utilsWeekDay *)fromOrdinal:(int32_t)ordinal __attribute__((swift_name("from(ordinal:)")));
 - (CommonKtor_utilsWeekDay *)fromValue:(NSString *)value __attribute__((swift_name("from(value:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_utilsMonth.Companion")))
@@ -2614,7 +2960,7 @@ __attribute__((swift_name("Ktor_utilsMonth.Companion")))
 @property (class, readonly, getter=shared) CommonKtor_utilsMonthCompanion *shared __attribute__((swift_name("shared")));
 - (CommonKtor_utilsMonth *)fromOrdinal:(int32_t)ordinal __attribute__((swift_name("from(ordinal:)")));
 - (CommonKtor_utilsMonth *)fromValue:(NSString *)value __attribute__((swift_name("from(value:)")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioMemory.Companion")))
@@ -2624,7 +2970,7 @@ __attribute__((swift_name("Ktor_ioMemory.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_ioMemoryCompanion *shared __attribute__((swift_name("shared")));
 @property (readonly) CommonKtor_ioMemory *Empty __attribute__((swift_name("Empty")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioBuffer.Companion")))
@@ -2635,7 +2981,7 @@ __attribute__((swift_name("Ktor_ioBuffer.Companion")))
 @property (class, readonly, getter=shared) CommonKtor_ioBufferCompanion *shared __attribute__((swift_name("shared")));
 @property (readonly) CommonKtor_ioBuffer *Empty __attribute__((swift_name("Empty")));
 @property (readonly) int32_t ReservedSize __attribute__((swift_name("ReservedSize")));
-@end;
+@end
 
 __attribute__((swift_name("Ktor_ioObjectPool")))
 @protocol CommonKtor_ioObjectPool <CommonKtor_ioCloseable>
@@ -2644,7 +2990,7 @@ __attribute__((swift_name("Ktor_ioObjectPool")))
 - (void)dispose __attribute__((swift_name("dispose()")));
 - (void)recycleInstance:(id)instance __attribute__((swift_name("recycle(instance:)")));
 @property (readonly) int32_t capacity __attribute__((swift_name("capacity")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioChunkBuffer.Companion")))
@@ -2656,7 +3002,7 @@ __attribute__((swift_name("Ktor_ioChunkBuffer.Companion")))
 @property (readonly) CommonKtor_ioChunkBuffer *Empty __attribute__((swift_name("Empty")));
 @property (readonly) id<CommonKtor_ioObjectPool> EmptyPool __attribute__((swift_name("EmptyPool")));
 @property (readonly) id<CommonKtor_ioObjectPool> Pool __attribute__((swift_name("Pool")));
-@end;
+@end
 
 __attribute__((swift_name("KotlinByteIterator")))
 @interface CommonKotlinByteIterator : CommonBase <CommonKotlinIterator>
@@ -2664,7 +3010,7 @@ __attribute__((swift_name("KotlinByteIterator")))
 + (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
 - (CommonByte *)next __attribute__((swift_name("next()")));
 - (int8_t)nextByte __attribute__((swift_name("nextByte()")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioInput.Companion")))
@@ -2673,7 +3019,7 @@ __attribute__((swift_name("Ktor_ioInput.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_ioInputCompanion *shared __attribute__((swift_name("shared")));
-@end;
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("Ktor_ioByteReadPacket.Companion")))
@@ -2683,57 +3029,31 @@ __attribute__((swift_name("Ktor_ioByteReadPacket.Companion")))
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKtor_ioByteReadPacketCompanion *shared __attribute__((swift_name("shared")));
 @property (readonly) CommonKtor_ioByteReadPacket *Empty __attribute__((swift_name("Empty")));
-@end;
+@end
 
+
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.1")
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinKTypeProjection")))
 @interface CommonKotlinKTypeProjection : CommonBase
 - (instancetype)initWithVariance:(CommonKotlinKVariance * _Nullable)variance type:(id<CommonKotlinKType> _Nullable)type __attribute__((swift_name("init(variance:type:)"))) __attribute__((objc_designated_initializer));
 @property (class, readonly, getter=companion) CommonKotlinKTypeProjectionCompanion *companion __attribute__((swift_name("companion")));
-- (CommonKotlinKVariance * _Nullable)component1 __attribute__((swift_name("component1()"))) __attribute__((deprecated("use corresponding property instead")));
-- (id<CommonKotlinKType> _Nullable)component2 __attribute__((swift_name("component2()"))) __attribute__((deprecated("use corresponding property instead")));
 - (CommonKotlinKTypeProjection *)doCopyVariance:(CommonKotlinKVariance * _Nullable)variance type:(id<CommonKotlinKType> _Nullable)type __attribute__((swift_name("doCopy(variance:type:)")));
 - (BOOL)isEqual:(id _Nullable)other __attribute__((swift_name("isEqual(_:)")));
 - (NSUInteger)hash __attribute__((swift_name("hash()")));
 - (NSString *)description __attribute__((swift_name("description()")));
 @property (readonly) id<CommonKotlinKType> _Nullable type __attribute__((swift_name("type")));
 @property (readonly) CommonKotlinKVariance * _Nullable variance __attribute__((swift_name("variance")));
-@end;
+@end
 
-__attribute__((swift_name("Kotlinx_coroutines_coreAtomicDesc")))
-@interface CommonKotlinx_coroutines_coreAtomicDesc : CommonBase
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
-+ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-- (void)completeOp:(CommonKotlinx_coroutines_coreAtomicOp<id> *)op failure:(id _Nullable)failure __attribute__((swift_name("complete(op:failure:)")));
-- (id _Nullable)prepareOp:(CommonKotlinx_coroutines_coreAtomicOp<id> *)op __attribute__((swift_name("prepare(op:)")));
-@property CommonKotlinx_coroutines_coreAtomicOp<id> *atomicOp __attribute__((swift_name("atomicOp")));
-@end;
 
-__attribute__((swift_name("Kotlinx_coroutines_coreOpDescriptor")))
-@interface CommonKotlinx_coroutines_coreOpDescriptor : CommonBase
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
-+ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-- (BOOL)isEarlierThanThat:(CommonKotlinx_coroutines_coreOpDescriptor *)that __attribute__((swift_name("isEarlierThan(that:)")));
-- (id _Nullable)performAffected:(id _Nullable)affected __attribute__((swift_name("perform(affected:)")));
-- (NSString *)description __attribute__((swift_name("description()")));
-@property (readonly) CommonKotlinx_coroutines_coreAtomicOp<id> * _Nullable atomicOp __attribute__((swift_name("atomicOp")));
-@end;
-
-__attribute__((objc_subclassing_restricted))
-__attribute__((swift_name("Kotlinx_coroutines_coreLockFreeLinkedListNode.PrepareOp")))
-@interface CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp : CommonKotlinx_coroutines_coreOpDescriptor
-- (instancetype)initWithAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next desc:(CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAbstractAtomicDesc *)desc __attribute__((swift_name("init(affected:next:desc:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
-+ (instancetype)new __attribute__((unavailable));
-- (void)finishPrepare __attribute__((swift_name("finishPrepare()")));
-- (id _Nullable)performAffected:(id _Nullable)affected __attribute__((swift_name("perform(affected:)")));
-- (NSString *)description __attribute__((swift_name("description()")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *affected __attribute__((swift_name("affected")));
-@property (readonly) CommonKotlinx_coroutines_coreAtomicOp<id> *atomicOp __attribute__((swift_name("atomicOp")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAbstractAtomicDesc *desc __attribute__((swift_name("desc")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *next __attribute__((swift_name("next")));
-@end;
-
+/**
+ * @note annotations
+ *   kotlin.SinceKotlin(version="1.1")
+*/
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinKVariance")))
 @interface CommonKotlinKVariance : CommonKotlinEnum<CommonKotlinKVariance *>
@@ -2744,7 +3064,8 @@ __attribute__((swift_name("KotlinKVariance")))
 @property (class, readonly) CommonKotlinKVariance *in __attribute__((swift_name("in")));
 @property (class, readonly) CommonKotlinKVariance *out __attribute__((swift_name("out")));
 + (CommonKotlinArray<CommonKotlinKVariance *> *)values __attribute__((swift_name("values()")));
-@end;
+@property (class, readonly) NSArray<CommonKotlinKVariance *> *entries __attribute__((swift_name("entries")));
+@end
 
 __attribute__((objc_subclassing_restricted))
 __attribute__((swift_name("KotlinKTypeProjection.Companion")))
@@ -2753,99 +3074,26 @@ __attribute__((swift_name("KotlinKTypeProjection.Companion")))
 + (instancetype)allocWithZone:(struct _NSZone *)zone __attribute__((unavailable));
 + (instancetype)companion __attribute__((swift_name("init()")));
 @property (class, readonly, getter=shared) CommonKotlinKTypeProjectionCompanion *shared __attribute__((swift_name("shared")));
+
+/**
+ * @note annotations
+ *   kotlin.jvm.JvmStatic
+*/
 - (CommonKotlinKTypeProjection *)contravariantType:(id<CommonKotlinKType>)type __attribute__((swift_name("contravariant(type:)")));
+
+/**
+ * @note annotations
+ *   kotlin.jvm.JvmStatic
+*/
 - (CommonKotlinKTypeProjection *)covariantType:(id<CommonKotlinKType>)type __attribute__((swift_name("covariant(type:)")));
+
+/**
+ * @note annotations
+ *   kotlin.jvm.JvmStatic
+*/
 - (CommonKotlinKTypeProjection *)invariantType:(id<CommonKotlinKType>)type __attribute__((swift_name("invariant(type:)")));
 @property (readonly) CommonKotlinKTypeProjection *STAR __attribute__((swift_name("STAR")));
-@end;
-
-__attribute__((swift_name("Kotlinx_coroutines_coreAtomicOp")))
-@interface CommonKotlinx_coroutines_coreAtomicOp<__contravariant T> : CommonKotlinx_coroutines_coreOpDescriptor
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
-+ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-- (void)completeAffected:(T _Nullable)affected failure:(id _Nullable)failure __attribute__((swift_name("complete(affected:failure:)")));
-- (id _Nullable)decideDecision:(id _Nullable)decision __attribute__((swift_name("decide(decision:)")));
-- (id _Nullable)performAffected:(id _Nullable)affected __attribute__((swift_name("perform(affected:)")));
-- (id _Nullable)prepareAffected:(T _Nullable)affected __attribute__((swift_name("prepare(affected:)")));
-@property (readonly) CommonKotlinx_coroutines_coreAtomicOp<id> *atomicOp __attribute__((swift_name("atomicOp")));
-@property (readonly) id _Nullable consensus __attribute__((swift_name("consensus")));
-@property (readonly) BOOL isDecided __attribute__((swift_name("isDecided")));
-@property (readonly) int64_t opSequence __attribute__((swift_name("opSequence")));
-@end;
-
-__attribute__((swift_name("Kotlinx_coroutines_coreLockFreeLinkedListNode")))
-@interface CommonKotlinx_coroutines_coreLockFreeLinkedListNode : CommonBase
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
-+ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-- (void)addLastNode:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)node __attribute__((swift_name("addLast(node:)")));
-- (BOOL)addLastIfNode:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)node condition:(CommonBoolean *(^)(void))condition __attribute__((swift_name("addLastIf(node:condition:)")));
-- (BOOL)addLastIfPrevNode:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)node predicate:(CommonBoolean *(^)(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *))predicate __attribute__((swift_name("addLastIfPrev(node:predicate:)")));
-- (BOOL)addLastIfPrevAndIfNode:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)node predicate:(CommonBoolean *(^)(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *))predicate condition:(CommonBoolean *(^)(void))condition __attribute__((swift_name("addLastIfPrevAndIf(node:predicate:condition:)")));
-- (BOOL)addOneIfEmptyNode:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)node __attribute__((swift_name("addOneIfEmpty(node:)")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAddLastDesc<CommonKotlinx_coroutines_coreLockFreeLinkedListNode *> *)describeAddLastNode:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)node __attribute__((swift_name("describeAddLast(node:)")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNodeRemoveFirstDesc<CommonKotlinx_coroutines_coreLockFreeLinkedListNode *> *)describeRemoveFirst __attribute__((swift_name("describeRemoveFirst()")));
-- (void)helpRemove __attribute__((swift_name("helpRemove()")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable)nextIfRemoved __attribute__((swift_name("nextIfRemoved()")));
-- (BOOL)remove __attribute__((swift_name("remove()")));
-- (id _Nullable)removeFirstIfIsInstanceOfOrPeekIfPredicate:(CommonBoolean *(^)(id _Nullable))predicate __attribute__((swift_name("removeFirstIfIsInstanceOfOrPeekIf(predicate:)")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable)removeFirstOrNull __attribute__((swift_name("removeFirstOrNull()")));
-- (NSString *)description __attribute__((swift_name("description()")));
-@property (readonly) BOOL isRemoved __attribute__((swift_name("isRemoved")));
-@property (readonly, getter=next_) id next __attribute__((swift_name("next")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *nextNode __attribute__((swift_name("nextNode")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *prevNode __attribute__((swift_name("prevNode")));
-@end;
-
-__attribute__((swift_name("Kotlinx_coroutines_coreLockFreeLinkedListNode.AbstractAtomicDesc")))
-@interface CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAbstractAtomicDesc : CommonKotlinx_coroutines_coreAtomicDesc
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer));
-+ (instancetype)new __attribute__((availability(swift, unavailable, message="use object initializers instead")));
-- (void)completeOp:(CommonKotlinx_coroutines_coreAtomicOp<id> *)op failure:(id _Nullable)failure __attribute__((swift_name("complete(op:failure:)")));
-- (id _Nullable)failureAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected __attribute__((swift_name("failure(affected:)")));
-- (void)finishOnSuccessAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next __attribute__((swift_name("finishOnSuccess(affected:next:)")));
-- (void)finishPreparePrepareOp:(CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp *)prepareOp __attribute__((swift_name("finishPrepare(prepareOp:)")));
-- (id _Nullable)onPreparePrepareOp:(CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp *)prepareOp __attribute__((swift_name("onPrepare(prepareOp:)")));
-- (void)onRemovedAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected __attribute__((swift_name("onRemoved(affected:)")));
-- (id _Nullable)prepareOp:(CommonKotlinx_coroutines_coreAtomicOp<id> *)op __attribute__((swift_name("prepare(op:)")));
-- (BOOL)retryAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(id)next __attribute__((swift_name("retry(affected:next:)")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable)takeAffectedNodeOp:(CommonKotlinx_coroutines_coreOpDescriptor *)op __attribute__((swift_name("takeAffectedNode(op:)")));
-- (id)updatedNextAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next __attribute__((swift_name("updatedNext(affected:next:)")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable affectedNode __attribute__((swift_name("affectedNode")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable originalNext __attribute__((swift_name("originalNext")));
-@end;
-
-__attribute__((swift_name("Kotlinx_coroutines_coreLockFreeLinkedListNodeAddLastDesc")))
-@interface CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAddLastDesc<T> : CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAbstractAtomicDesc
-- (instancetype)initWithQueue:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)queue node:(T)node __attribute__((swift_name("init(queue:node:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
-+ (instancetype)new __attribute__((unavailable));
-- (void)finishOnSuccessAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next __attribute__((swift_name("finishOnSuccess(affected:next:)")));
-- (void)finishPreparePrepareOp:(CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp *)prepareOp __attribute__((swift_name("finishPrepare(prepareOp:)")));
-- (BOOL)retryAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(id)next __attribute__((swift_name("retry(affected:next:)")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable)takeAffectedNodeOp:(CommonKotlinx_coroutines_coreOpDescriptor *)op __attribute__((swift_name("takeAffectedNode(op:)")));
-- (id)updatedNextAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next __attribute__((swift_name("updatedNext(affected:next:)")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable affectedNode __attribute__((swift_name("affectedNode")));
-@property (readonly) T node __attribute__((swift_name("node")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *originalNext __attribute__((swift_name("originalNext")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *queue __attribute__((swift_name("queue")));
-@end;
-
-__attribute__((swift_name("Kotlinx_coroutines_coreLockFreeLinkedListNodeRemoveFirstDesc")))
-@interface CommonKotlinx_coroutines_coreLockFreeLinkedListNodeRemoveFirstDesc<T> : CommonKotlinx_coroutines_coreLockFreeLinkedListNodeAbstractAtomicDesc
-- (instancetype)initWithQueue:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)queue __attribute__((swift_name("init(queue:)"))) __attribute__((objc_designated_initializer));
-- (instancetype)init __attribute__((swift_name("init()"))) __attribute__((objc_designated_initializer)) __attribute__((unavailable));
-+ (instancetype)new __attribute__((unavailable));
-- (id _Nullable)failureAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected __attribute__((swift_name("failure(affected:)")));
-- (void)finishOnSuccessAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next __attribute__((swift_name("finishOnSuccess(affected:next:)")));
-- (void)finishPreparePrepareOp:(CommonKotlinx_coroutines_coreLockFreeLinkedListNodePrepareOp *)prepareOp __attribute__((swift_name("finishPrepare(prepareOp:)")));
-- (BOOL)retryAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(id)next __attribute__((swift_name("retry(affected:next:)")));
-- (CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable)takeAffectedNodeOp:(CommonKotlinx_coroutines_coreOpDescriptor *)op __attribute__((swift_name("takeAffectedNode(op:)")));
-- (id)updatedNextAffected:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)affected next:(CommonKotlinx_coroutines_coreLockFreeLinkedListNode *)next __attribute__((swift_name("updatedNext(affected:next:)")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable affectedNode __attribute__((swift_name("affectedNode")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode * _Nullable originalNext __attribute__((swift_name("originalNext")));
-@property (readonly) CommonKotlinx_coroutines_coreLockFreeLinkedListNode *queue __attribute__((swift_name("queue")));
-@property (readonly) T _Nullable result __attribute__((swift_name("result")));
-@end;
+@end
 
 #pragma pop_macro("_Nullable_result")
 #pragma clang diagnostic pop
